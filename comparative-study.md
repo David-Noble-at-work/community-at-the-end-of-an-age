@@ -114,7 +114,7 @@ In the message I wrote from Lviv, I said, “There’s no smell of fear in the a
 
 ### 1.2 A cup of tea
 
-In Lviv, I went to a place that was part cabaret, part family restaurant. I was wearing a pink button-down shirt and a brown-and-blue blazer. There were accordions and brass instruments playing Prince.
+In Lviv, I went to a place that was part cabaret, part family restaurant. I was wearing a pink button-down shirt and a brown-and-blue blazer. There were accordions and brass instruments playing Prince and Queen. Everyone sang along.
 
 An elderly couple invited me to their table. They wore sweaters that looked handmade, with work pants. We shared tea and used a translator to help us talk. When it was time to say goodbye, we shook hands and hugged.
 
