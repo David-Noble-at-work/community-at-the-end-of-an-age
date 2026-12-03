@@ -146,7 +146,7 @@ It represents an ideal. The village has a life of its own, and the figures above
 
 That is what I want from the people who govern us.
 
-I want them to help make it possible to raise children, care for parents, earn a living, and remain connected to the people we love. I want the village to be able to carry on when the people watching over it change.
+I want them to help make it possible to raise children, care for parents, earn a living, and remain connected to the people they love. I want the village to be able to carry on when the people watching over it change.
 
 And I want us to have some protection when those people turn out to be less angelic than we hoped.
 
