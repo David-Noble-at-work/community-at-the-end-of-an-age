@@ -6,7 +6,7 @@ Dear Senator Cantwell, Senator Murray, and Representative Schrier,
 
 I am writing as a constituent of all three of you. My home is in the Redmond area of Washington’s 8th Congressional District.
 
-I am sending and accompanying essay, *Community at the End of an Age*, because I am concerned about the breakdown of community and the concentration of power surrounding artificial intelligence. My central question is whether ordinary people, businesses, and government itself will retain meaningful independence as they become more dependent on technology controlled by a handful of corporations.
+I am sending and accompanying essay, *Community at the End of an Age*, because I am concerned about the breakdown of community and the concentration of power surrounding artificial intelligence. My central question is whether ordinary people, businesses, communities, and government itself will retain meaningful independence as they become more dependent on technology controlled by a handful of corporations.
 
 I want Congress to address AI safety and concentrated ownership together. Communities need protection from dangerous uses of AI, and they need the means to use this technology on terms they can help shape.
 
