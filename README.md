@@ -3,7 +3,7 @@
 An essay by David Noble about community, political power, and the concentration
 of control over artificial intelligence, informed by a visit to Poland and Ukraine.
 
-**[Read the essay and congressional cover letter](comparative-study.md).**
+**[Read congressional cover letter and the essay](comparative-study.md).**
 
 ![My Lviv painting: two angels over a village.](comparative-study.png)
 
