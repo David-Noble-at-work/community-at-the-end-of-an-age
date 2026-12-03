@@ -84,7 +84,7 @@ Patrick Deneen’s _Why Liberalism Failed_ helped me understand why a society of
 
 In Lviv, strangers made room for me at their table. A city stopped together to remember its dead. People spoke of being Polish or Ukrainian while expressing little faith in their governments. Their belonging reached beyond the people in charge. Those encounters gave me a clearer picture of what community means—and what I want government to help protect.
 
-We have already put considerable trust in technology companies. Social media has shown that easier connection can come with costs to our time together, privacy, and control over the places where we communicate. [Social media study][social-media-study]; [FTC, 2024][ftc-social-media] AI could extend that dependence into more of our work, public services, and government decisions.
+We have already put considerable trust in technology companies. Social media has shown that easier connection can come with costs to our time together, privacy, and control over the places where we communicate. [Social media study][social-media-study]; [FTC, 2024][ftc-social-media] AI has extended that dependence into more of our work, public services, and government decisions.
 
 I want this technology to strengthen our ability to care for one another and govern our own lives. That requires meaningful choices, independent oversight, and ways to challenge both companies and government when they cause harm. The people promising renewal must be judged by the power they leave in ordinary people’s hands.
 
