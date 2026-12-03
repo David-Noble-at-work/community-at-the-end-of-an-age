@@ -6,7 +6,7 @@ Dear Senator Cantwell, Senator Murray, and Representative Schrier,
 
 I am writing as a constituent of all three of you. My home is in the Redmond area of Washington’s 8th Congressional District.
 
-I am sending and accompanying essay, *Community at the End of an Age*, because I am concerned about the concentration of power surrounding artificial intelligence. My central question is whether ordinary people, businesses, communities, and government itself will retain meaningful independence as they become more dependent on technology controlled by a handful of corporations.
+I am sending the accompanying essay, *Community and Power at the End of an Age*, because I am concerned about the concentration of power surrounding artificial intelligence. My central question is whether ordinary people, businesses, communities, and government itself will retain meaningful independence as they become more dependent on technology controlled by a handful of corporations.
 
 I want Congress to address AI safety and concentrated ownership together. Communities need protection from dangerous uses of AI, and they need the means to use this technology on terms they can help shape.
 
@@ -74,9 +74,19 @@ David Noble
 
 ---
 
-# Community at the End of an Age
+# Community and Power at the End of an Age
 
-_What I brought home from Poland and Ukraine._
+_Technology, trust, and the life we share._
+
+## Abstract
+
+Patrick Deneen’s _Why Liberalism Failed_ helped me understand why a society offering more choices can still leave people feeling less rooted in family and community. Jacques Barzun’s _From Dawn to Decadence_ helped me think about what happens when an age loses confidence in the ideas and institutions that sustained it. Their books frame a question that became personal during my visit to Poland and Ukraine: what must we preserve, and whom should we trust with the power to shape what comes next? [Deneen, 2018][deneen-why]; [Barzun interview][barzun-interview]
+
+In Lviv, strangers made room for me at their table. A city stopped together to remember its dead. People spoke of being Polish or Ukrainian while expressing little faith in their governments. Their belonging reached beyond the people in charge. Those encounters gave me a clearer picture of what community means—and what I want government to help protect.
+
+We have already put considerable trust in technology companies. Social media has shown that easier connection can come with costs to our time together, privacy, and control over the places where we communicate. [Social media study][social-media-study]; [FTC, 2024][ftc-social-media] AI could extend that dependence into more of our work, public services, and government decisions.
+
+I want this technology to strengthen our ability to care for one another and govern our own lives. That requires meaningful choices, independent oversight, and ways to challenge both companies and government when they cause harm. The people promising renewal must be judged by the power they leave in ordinary people’s hands.
 
 ## 1. Community at the end of an age
 
@@ -237,11 +247,31 @@ Artificial intelligence makes that question urgent. If it develops as its builde
 
 The people promising to rebuild our society are asking for our trust at a moment when technology could greatly enlarge their reach. Before granting that trust, I want to know what will protect our ability to govern our own lives when their judgment fails.
 
-## 2. Political power, technology, and the question of trust
+## 2. Technology, community, political power, and the question of trust
+
+The elderly couple who invited me to share tea in Lviv made time for a stranger. We needed help with the language, but they were willing to make the effort. That small encounter stays with me because it contained something a community needs: people willing to give one another their attention.
+
+I believe we have already lost too much of that. The concern running through this essay begins with what is happening to our lives now.
+
+We placed considerable trust in companies such as Apple and Meta. Their products offered convenience and new ways to stay connected. Think of a grandparent seeing a distant grandchild on a screen, or neighbors using a group message to arrange meals for someone recovering from surgery. These are valuable additions to ordinary life.
+
+Now picture a family at dinner, each person looking at a different screen. Or someone opening an app to check a neighborhood announcement and finding, twenty minutes later, that they are still scrolling. The people nearby have not become less important. Their attention has gone somewhere else.
+
+There is evidence behind this concern. In a randomized experiment conducted in 2018, people assigned to take four weeks off Facebook reported spending more time with family and friends and showed a modest improvement in well-being. They also knew less about the news. The study does not settle every argument about social media, but it gives us a concrete example of how time on a platform can displace time with people outside it. [Allcott and colleagues, 2020][social-media-study]
+
+The companies’ interests help explain why this deserves scrutiny. Meta reported in its 2025 annual report that nearly all its revenue came from advertising. It also identified declining engagement, including less time spent on its products, as a risk to its business. A company can therefore have a financial reason to keep us engaged when our families would benefit from our putting the phone down. That is a conflict we should recognize when deciding how much trust to place in the company. [Meta, 2025 annual report][meta-annual]
+
+Apple exercises a different kind of power through its operating systems, its App Store, and the rules governing access to its platform. Its role is significant enough that European regulators formally designate it a gatekeeper for several of those services. That designation is about its position in the market; it does not, by itself, establish wrongdoing. It does identify a concentration of control over tools on which other people and businesses depend. [Apple’s DMA information][apple-dma]
+
+Our privacy belongs in this discussion too. In its 2024 examination of major social-media and video-streaming services, the Federal Trade Commission documented extensive collection of personal information and inadequate safeguards. The practices examined dated to 2019–2020. They provide a record of how information about people was collected and used while those people often had little meaningful control over it. [FTC, 2024][ftc-social-media]
+
+These experiences should shape how we approach AI. A community needs time together, livelihoods, privacy, and the freedom to make decisions about its own life. If the tools on which it depends are controlled elsewhere, the people who own those tools can acquire influence over all of these things. A neighborhood organization may be able to change a social-media platform. A hospital, school system, or public agency could find it much harder to replace an AI supplier once that supplier’s systems are woven into its daily work.
 
 My concern is what happens when **control of powerful AI, immense private wealth, and the authority of government reinforce one another**. If government becomes dependent on a few corporate suppliers while failing to impose effective limits, those companies may gain lasting influence over decisions that belong to the public.
 
-The danger reaches into ordinary life: the work available to us, the information collected about us, and our ability to challenge decisions that hurt us. The relationships and capabilities already established deserve examination now.
+That would affect our ability to earn a living, care for one another, organize, disagree, and seek help when something goes wrong. Promises to restore community deserve particular scrutiny when the arrangements being built could leave communities with less control over these parts of their lives.
+
+Trust must come with ways to question decisions, obtain evidence, choose alternatives, and compel a remedy. **A community should not have to depend on the continuing goodwill of a company or political leader to keep its life together.**
 
 ### 2.1 Who owns the technology?
 
@@ -456,6 +486,29 @@ The travel scenes draw on my own accounts of the trip. The pension example is hy
 
 - The Who, [“Won’t Get Fooled Again,” official site][the-who].
 
+### Social media, community, and platform control
+
+- Hunt Allcott, Luca Braghieri, Sarah Eichmeyer, and Matthew Gentzkow,
+  [“The Welfare Effects of Social Media,” _American Economic Review_ 110(3),
+  March 2020, pp. 629–676][social-media-study]. The randomized experiment took
+  place around the 2018 U.S. midterm election and studied four weeks of
+  Facebook deactivation. The reported benefits and costs concern that
+  experiment; they do not establish that social media alone caused a broader
+  decline in community.
+
+- Meta Platforms, [2025 annual report, Form 10-K][meta-annual], particularly
+  its descriptions of advertising revenue and risks from declining user
+  engagement.
+
+- Apple, [European Digital Markets Act information][apple-dma], identifying
+  its designated gatekeeper services and linking its compliance reports.
+
+- Federal Trade Commission, [_A Look Behind the Screens: Examining the Data
+  Practices of Social Media and Video Streaming Services_, September
+  2024][ftc-social-media]. The findings concern practices in 2019–2020 and are
+  presented collectively; not every finding applies to every company
+  examined. Apple was not among the services studied.
+
 ### AI ownership, political relationships, and government systems
 
 - Federal Trade Commission, [staff report on AI partnerships and investments,
@@ -585,3 +638,7 @@ The travel scenes draw on my own accounts of the trip. The pension example is hy
 [huang-hearing]: https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls
 [huang-board]: https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx
 [huang-compliance]: https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs
+[social-media-study]: https://www.aeaweb.org/articles?id=10.1257/aer.20190658
+[meta-annual]: https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm
+[apple-dma]: https://www.apple.com/legal/dma/
+[ftc-social-media]: https://www.ftc.gov/system/files/ftc_gov/pdf/Social-Media-6b-Report-9-11-2024.pdf
