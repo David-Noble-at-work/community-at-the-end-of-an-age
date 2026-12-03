@@ -80,7 +80,7 @@ _Technology, trust, and the life we share._
 
 ## Abstract
 
-Patrick Deneen’s _Why Liberalism Failed_ helped me understand why a society offering more choices can still leave people feeling less rooted in family and community. Jacques Barzun’s _From Dawn to Decadence_ helped me think about what happens when an age loses confidence in the ideas and institutions that sustained it. Their books frame a question that became personal during my visit to Poland and Ukraine: what must we preserve, and whom should we trust with the power to shape what comes next? [Deneen, 2018][deneen-why]; [Barzun interview][barzun-interview]
+Patrick Deneen’s _Why Liberalism Failed_ helped me understand why a society offering more choices can still leave people feeling less rooted in family and community. Jacques Barzun’s _From Dawn to Decadence_ helped me think about what happens when an age loses confidence in the ideas and institutions that sustained it. Their books frame a question that became personal during my visit to Poland and Ukraine in October 2026: what must we preserve, and whom should we trust with the power to shape what comes next? [Deneen, 2018][deneen-why]; [Barzun interview][barzun-interview]
 
 In Lviv, strangers made room for me at their table. A city stopped together to remember its dead. People spoke of being Polish or Ukrainian while expressing little faith in their governments. Their belonging reached beyond the people in charge. Those encounters gave me a clearer picture of what community means—and what I want government to help protect.
 
