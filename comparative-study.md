@@ -100,9 +100,9 @@ When I think about what a better way of living might look like, I keep coming ba
 
 I had come to Lviv from Kraków, which I thought was amazing. Lviv struck me as a city of some of the kindest, gentlest, most elegant people I had ever met. I described the young women as moving with a pixie-like grace. Conversation on the streets sounded like singing.
 
-People were out day and night. They seemed especially fond of coffee, chocolate, and ice cream, made right there in the places selling them. Around the main square there was café after café, church after church.
+People were out day and night. They seemed especially fond of coffee, chocolate, and ice cream, made right there in the places selling them. Around the main square there was café after café, church after church, house after house, with children playing in the streets.
 
-The city was also rundown. Buildings hit by bombs were draped in enormous banners whose message to the Russians amounted to: fuck off. Huge QR codes invited people to contribute to the cause.
+The city was also rundown. Apartment buildings hit by bombs were draped in enormous banners whose message to the Russians amounted to: fuck off. Huge QR codes invited people to contribute to the cause.
 
 Every morning at nine, a broadcast of two drumsticks tapping together signaled a minute of silence. People stopped what they were doing. They stood with their heads bowed.
 
