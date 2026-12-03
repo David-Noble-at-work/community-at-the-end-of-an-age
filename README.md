@@ -1,4 +1,4 @@
-# Community at the End of an Age
+# Community and Power at the End of an Age
 
 An essay by David Noble about community, political power, and the concentration
 of control over artificial intelligence, informed by a visit to Poland and Ukraine.
