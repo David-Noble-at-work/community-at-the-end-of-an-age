@@ -36,10 +36,10 @@ quoted third-party material remain with their respective rights holders;
 this license does not grant rights that I do not own.
 
 [^ai-assistance]:
-    **AI assistance:** I used ChatGPT extensively to help research, draft, revise, and check sources for this essay and its congressional cover letter. The firsthand experiences and central concerns are mine; much of the wording was developed through that collaboration. I take responsibility for what I publish and welcome corrections to the facts, quotations, and reasoning.
-
-    `Assisted-by: ChatGPT` identifies the assistant tool used for this revision. In my usual Codex CLI workflow, the corresponding attribution would be `Assisted-by: Codex`. The tool name is separate from the model details below.
-
+    `Assisted-by: ChatGPT`
+    
+    I used ChatGPT extensively to help research, draft, revise, and check sources for this essay and its congressional cover letter. The firsthand experiences and central concerns are mine; much of the wording was developed through that collaboration. I take responsibility for what I publish and welcome corrections to the facts, quotations, and reasoning.
+    
     ```yaml
     maker: OpenAI
     model: GPT-6 Astra Pro
