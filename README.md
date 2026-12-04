@@ -5,6 +5,25 @@ of control over artificial intelligence, informed by a visit to Poland and Ukrai
 
 **[Read the congressional cover letter and essay](comparative-study.md).**
 
+## Feedback welcome
+
+I’m looking for critical readers of this essay about community, political
+power, and concentrated control of AI. I welcome factual corrections,
+missing evidence, and challenges to its conclusions.
+
+I would especially welcome readers concerned that making powerful AI models
+available to download and modify creates serious safety risks.
+
+- Where does the essay overstate its evidence or underestimate those risks?
+- What safeguards would allow broader independent use without making a few
+  companies permanent gatekeepers?
+- Are the people quoted represented fairly, and what would make their
+  commitments to safety and public accountability enforceable?
+
+Please [open an issue](https://github.com/David-Noble-at-work/community-at-the-end-of-an-age/issues)
+with a specific passage, question, correction, or source. You do not need
+to agree with the essay to help improve it.
+
 ![My Lviv painting: two angels over a village.](comparative-study.png)
 
 ## License
