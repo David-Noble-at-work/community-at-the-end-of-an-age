@@ -5,6 +5,8 @@ of control over artificial intelligence, informed by a visit to Poland and Ukrai
 
 **[Read the congressional cover letter and essay](comparative-study.md).**
 
+![My Lviv painting: two angels over a village.](comparative-study.png)
+
 ## Feedback welcome
 
 I’m looking for critical readers of this essay about community, political
@@ -24,8 +26,6 @@ Please [open an issue](https://github.com/David-Noble-at-work/community-at-the-e
 with a specific passage, question, correction, or source. You do not need
 to agree with the essay to help improve it.
 
-![My Lviv painting: two angels over a village.](comparative-study.png)
-
 ## License
 
 Copyright 2026 David Noble.
@@ -43,8 +43,6 @@ this license does not grant rights that I do not own.
     ```yaml
     maker: OpenAI
     model: GPT-6 Astra Pro
-    version: null
-    effort: null
+    version: 26.1120.50957
+    effort: Extra High
     ```
-
-    The precise model version and configured effort level were not exposed by this session, so those fields are recorded as `null`.
