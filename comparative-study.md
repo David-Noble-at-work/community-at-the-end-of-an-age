@@ -180,8 +180,6 @@ That is where Deneen’s argument makes sense to me. Telling people to be better
 
 I do not dismiss that. A town needs jobs. Children need schools. Older people need care. Families need time together. Decisions made far beyond the family dinner table affect all of these things.
 
-There is an older warning here. Lenin argued that a society freed from class domination would first require a dictatorship of the proletariat to overcome the old ruling class. The eventual promise was freedom from coercive government; the immediate requirement was coercive power. [Lenin, 1917][lenin-state]
-
 Deneen seeks a different society. He values inherited institutions and describes electoral pressure as a way for ordinary people to hold leaders accountable. Those differences matter. [Deneen interview][deneen-hub] I am comparing the problem of accountability during a transition, not equating their ideologies or methods. What protects people when leaders claim greater power to build a better society and then decide they know best?
 
 The people I met in Poland and Ukraine helped me understand a belonging that survives disappointment with government. Their language, memories, and loyalties remained their own. That gives me a specific test for anyone promising to restore community: **can people reject their leaders’ vision of the good life and still retain the rights and practical means to build a different one?**
