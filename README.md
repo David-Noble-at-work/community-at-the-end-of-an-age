@@ -24,13 +24,13 @@ A commons does not mean unrestricted access to every capability. Shared resource
 
 ### Four principles of democratized AI
 
-1. **Shared Knowledge.** Recognize humanity's accumulated knowledge as a commons. Establish legal protections against permanently enclosing broadly useful AI capabilities within exclusive corporate control, while preserving legitimate rights in original creations and private information.
+1. **Shared Knowledge.** Recognize humanity's accumulated knowledge as a commons. Establish legal protections against permanently enclosing broadly useful AI capabilities within exclusive corporate control, while preserving legitimate rights in original creations and private information. Corporations pay for oil and mineral rights. Commercial entities should pay similarly for the right to profit from models that package the accumulated knowledge of mankind.
 
-2. **Practical Independence.** Make it possible for individuals, universities, businesses, and communities to develop, operate, modify, and maintain AI independently through open-weight models, affordable computing, usable licenses, and shared infrastructure.
+2. **Practical Independence.** Make it possible for individuals, universities, businesses, and communities to develop, operate, modify, and maintain AI independently through open-weight models, affordable computing, usable licenses, and shared infrastructure. It should be possible for any person with an idea to develop that idea and manufacture products with help from an agent that they alone control. My vision is Bill Gates’s taken into the age of AI. It is a vision of an agentic computer on every desk and in every home." This was the core goal behind the early push to make personal computers affordable, accessible, and powered by hardware and software. It is apropos at this moment in time.
+   
+4. **Binding Accountability.** Establish independent safety standards, meaningful oversight, and enforceable consequences for misconduct by corporations and the individuals who direct them. Neither technological achievement nor economic importance should confer immunity.
 
-3. **Enforceable Accountability.** Establish independent safety standards, meaningful oversight, and enforceable consequences for misconduct by corporations and the individuals who direct them. Neither technological achievement nor economic importance should confer immunity.
-
-4. **Distributed Power.** Prevent a handful of corporations from controlling the essential infrastructure of AI, capturing its economic benefits, or making governments and communities dependent on their continuing permission.
+5. **Distributed Power.** Prevent a handful of corporations from controlling the essential infrastructure of AI, capturing its economic benefits, or making governments and communities dependent on their continuing permission.
 
 **Access is not independence.** Affordable access to corporate AI services is not equivalent to the freedom to develop and operate AI without those corporations.
 
