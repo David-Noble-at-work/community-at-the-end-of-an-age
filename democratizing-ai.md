@@ -13,7 +13,7 @@ recipients:
 
 # Democratizing Artificial Intelligence
 
-#### **Shared Knowledge, Practical Independence, Enforceable Accountability, and Distributed Power**
+#### **Shared Knowledge, Practical Independence, Binding Accountability, and Distributed Power**
 
 **To:** Senator Maria Cantwell, Senator Patty Murray, and Representative Kim Schrier  
 **From:** David Noble, Washington's 8th Congressional District
