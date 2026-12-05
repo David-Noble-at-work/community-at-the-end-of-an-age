@@ -1,6 +1,6 @@
 # [Democratizing Artificial Intelligence](democratizing-ai.md)
 
-**Shared Knowledge, Practical Independence, Enforceable Accountability, and Distributed Power**
+## Shared Knowledge, Practical Independence, Enforceable Accountability, and Distributed Power
 
 An open letter by David Noble to Senators Maria Cantwell and Patty Murray and Representative Kim Schrier, calling on Congress to establish a legal and institutional framework that makes artificial intelligence a broadly shared human capability rather than a source of concentrated corporate power.
 
