@@ -4,8 +4,6 @@
 
 An open letter by David Noble to Senators Maria Cantwell and Patty Murray and Representative Kim Schrier, calling on Congress to establish a legal and institutional framework that makes artificial intelligence a broadly shared human capability rather than a source of concentrated corporate power.
 
-**[Read the congressional letter and accompanying essay](comparative-study.md)**
-
 ## The argument
 
 Humanity's accumulated knowledge is a common inheritance, developed over thousands of years through discovery, invention, creativity, and shared experience.
