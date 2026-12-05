@@ -11,7 +11,9 @@ recipients:
   - Representative Kim Schrier
 ---
 
-# Democratizing Artificial Intelligence: Knowledge as a Commons, Enforceable Accountability, and Distributed Power
+# Democratizing Artificial Intelligence
+
+#### **Shared Knowledge, Practical Independence, Enforceable Accountability, and Distributed Power**
 
 **To:** Senator Maria Cantwell, Senator Patty Murray, and Representative Kim Schrier  
 **From:** David Noble, Washington's 8th Congressional District
@@ -140,13 +142,13 @@ The federal government must retain not only the legal authority to regulate thes
 
 **Representative Schrier:** Your work on the *Doctors Not AI Act* addresses accountability in consequential decisions affecting patients. What comparable enforceable protections and structural safeguards should Congress establish for employment, education, public services, and the wider AI economy?[^schrier]
 
-Please identify the measures you support, the gaps you see, and the steps you intend to take. I would welcome a discussion with your staff and an opportunity to contribute my experience in software and technology.
-
 **Humanity's accumulated knowledge should benefit humanity. AI must become a shared capability, not a permanent source of corporate privilege.**
 
 **If the only people who can stop an abuse are the people accused of committing it, our system has failed the fundamental test of independent accountability.**
 
 This is the standard I ask Congress to establish.
+
+Please identify the measures you support, the gaps you see, and the steps you intend to take. I would welcome a discussion with your staff and a chance to contribute my experience in software and technology.
 
 Sincerely,
 
