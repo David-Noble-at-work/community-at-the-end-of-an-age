@@ -1,77 +1,9 @@
-# Cover letter
-
-## Subject: AI safety, concentrated ownership, and public accountability
-
-Dear Senator Cantwell, Senator Murray, and Representative Schrier,
-
-I am writing as a constituent of all three of you. My home is in the Redmond area of Washington’s 8th Congressional District.
-
-I am sending the accompanying essay, *Community and Power at the End of an Age*, because I am concerned about the concentration of power surrounding artificial intelligence. My central question is whether ordinary people, businesses, communities, and government itself will retain meaningful independence as they become more dependent on technology controlled by a handful of corporations.
-
-I want Congress to address AI safety and concentrated ownership together. Communities need protection from dangerous uses of AI, and they need the means to use this technology on terms they can help shape.
-
-I welcome Senator Maria Cantwell’s October 7 framework. Its six principles address enforceable federal standards; continuing independent tests and audits; transparency, liability, and whistleblower protections; government and industry cooperation for the public good; protections for children, workers, and people affected by AI decisions; and international cooperation. I particularly support independent scrutiny, responsibility for harm, and the ability to challenge consequential decisions.
-
-The framework also supports open-source development and wider access to computing. What I do not see explicitly addressed is how Congress will prevent concentrated ownership from leaving the public dependent on a few suppliers. Broader access to their services can still leave those companies setting the terms.
-
-Consider the scale. On December 2, 2026, Apple, Microsoft, Alphabet, Amazon, Meta, Nvidia, and Tesla had a combined market value of approximately $22 trillion. Their value across all their businesses was equivalent to roughly two-thirds of a year’s economic output of the entire United States—about eight months of everything our economy produces at the latest measured pace.
-
-The risk arises when institutions cannot function without a particular supplier. Imagine a public agency that discovers a serious problem but cannot replace the company operating its systems without interrupting essential services. Its legal authority may be considerable; its practical freedom to act may be much smaller. The FTC’s 2025 examination of major cloud and AI partnerships identified potential restrictions on access to computing resources and arrangements that could make changing providers more difficult.
-
-This is why I welcome Chinese model releases that people can download, adapt, and run independently. Qwen3 and DeepSeek-V3.2 are concrete examples. I believe such releases offer one of the quickest available paths toward putting this technology into more hands. Congress should encourage comparable openness here and help make the necessary computing resources affordable. A small business, university, or community should have a realistic opportunity to operate capable AI under its own control.
-
-Safety obligations should follow the risks of the system and its use, wherever it was developed. Independent developers need access to testing and computing resources so they can meet those obligations. We should guard against rules whose cost leaves only the largest companies able to participate.
-
-Please identify the legislation and oversight your office will pursue in these six areas:
-
-1. **Concentrated ownership and competition.** What antitrust enforcement, merger restrictions, or other measures affecting ownership and control will you support to prevent a few firms from controlling essential AI infrastructure? Will you support affordable, publicly or independently operated computing capacity and independent deployment for smaller businesses, researchers, and public institutions?
-
-2. **Government dependence on suppliers.** Will you require contracts that preserve independent inspection, usable access to public records, and the practical ability to change providers while keeping essential services running? Agencies need workable alternatives when a supplier raises prices, changes terms, or resists oversight.
-
-3. **Surveillance and personal information.** What limits will you support on agency and contractor access to government records, combining those records with commercially obtained information, reusing information for new purposes, and using AI to identify or track people? What legal authorization, public disclosure, and independent review will be required?
-
-4. **Independent oversight with authority to act.** Who will have the access to evidence, resources, and authority to examine government systems and their contractors, report findings, and compel unlawful practices to stop? How will that oversight be protected from political interference?
-
-5. **Remedies ordinary people can use.** Someone denied benefits, employment, credit, or medical care should be able to learn how AI affected the decision, obtain relevant evidence, correct errors, and seek an independent hearing and enforceable remedy. What rights and procedures will you establish, and who will be responsible for making them work?
-
-6. **Political and financial conflicts.** How will donor relationships, personal investments, business interests, and movement between public office and industry be disclosed and addressed? What rules will govern procurement, recusals, and enforcement when influential suppliers have close ties to elected officials?
-
-These protections must apply to every administration and every supplier. They must work even when enforcement costs the governing party power or its influential allies money. An institution independent of the company or agency being challenged must be able to stop unlawful conduct and order a remedy that can actually be enforced.
-
-**If the only people who can stop an abuse are the people accused of committing it, the system fails the test.**
-
-Please provide a substantive response identifying the bills, hearings, procurement reforms, and enforcement oversight your office supports, the gaps you believe remain, and the next steps you intend to take. I want to know how Congress will protect our ability to benefit from AI while preserving our freedom to govern our own lives.
-
-Each of you has a different opportunity to act on these concerns. I would welcome a reply that reflects your own judgment and responsibilities, including where you disagree with my assessment.
-
-Senator Cantwell, I would particularly value your assessment of how your six-point framework could become legislation that addresses concentrated ownership and control. What role do you see for open models and affordable computing, and which measures are you prepared to advance?
-
-Senator Murray, I would welcome your judgment on how federal funding and procurement conditions could reduce government dependence on powerful technology suppliers and give independent oversight the resources it needs. Through your work on appropriations, which steps do you consider both necessary and achievable?
-
-Representative Schrier, your work on the Doctors Not AI Act addresses a concrete example of the risks described here. I would appreciate your assessment of the House legislation and oversight needed to protect people from harmful AI decisions and concentrated corporate power, and which measures you are prepared to advance.
-
-Thank you in advance for considering these questions and replying to the substance of this letter and the accompanying essay. I would value both your proposed actions and your candid assessment of the obstacles.
-
-Finally, please let me know how I can help advance these goals. Would a discussion with your staff, further written analysis, participation in public hearings, or work with constituent groups be useful? I would appreciate your guidance on where my experience in software and technology, and my participation as a constituent, could make a practical difference.
-
-Sincerely,
-
-David Noble
-
-### Sources for the cover letter
-
-1. [Senator Cantwell’s six-principle AI governance framework, October 7, 2026](https://www.commerce.senate.gov/press/dem/release/cantwell-outlines-comprehensive-governance-framework-for-safe-and-secure-frontier-ai/).
-
-2. [Company market values](https://stockanalysis.com/list/largest-us-companies/) and the [November 25, 2026 congressional summary of U.S. GDP](https://www.jec.senate.gov/public/index.cfm/republicans/2026/11/q3-gdp-strongest-growth-since-q3-2023-october-inflation-up-disposable-income-increased). The seven company values reported for December 2 total approximately $22.06 trillion. Third-quarter nominal GDP at an annual rate was $33.056 trillion; the ratio is 66.7%. Valuations cover the companies’ full businesses. This comparison illustrates scale; it does not measure their ownership of the economy or their AI market share.
-
-3. [FTC findings on cloud and AI partnerships, January 17, 2025](https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-issues-staff-report-ai-partnerships-investments-study).
-
-4. [Qwen3 release and licensing information](https://qwenlm.github.io/blog/qwen3/); [DeepSeek-V3.2 model release and licensing information](https://huggingface.co/deepseek-ai/DeepSeek-V3.2).
-
-5. [Senator Murray’s committee responsibilities][cover-murray].
-
-6. [Representative Schrier’s work on the Doctors Not AI Act, September 1, 2026][cover-schrier].
-
+---
+title: Community at the End of an Age
+status: draft
+review_ready: false
+publication_ready: false
+revision_required: substantial
 ---
 
 # Community and Power at the End of an Age
@@ -86,7 +18,7 @@ In Lviv, strangers made room for me at their table. A city stopped together to r
 
 We have already put considerable trust in technology companies. Social media has shown that easier connection can come with costs to our time together, privacy, and control over the places where we communicate. [Social media study][social-media-study]; [FTC, 2024][ftc-social-media] AI has extended that dependence into more of our work, public services, and government decisions.
 
-I want this technology to strengthen our ability to care for one another and govern our own lives. That requires meaningful choices, independent oversight, and ways to challenge both companies and government when they cause harm. The people promising renewal must be judged by the power they leave in ordinary people’s hands.
+I want this technology to strengthen our ability to care for one another and govern our own lives. That requires meaningful choices, independent safety testing and oversight, and ways to challenge both companies and government when they cause harm. Wider access must come with safeguards suited to what each system can do. The people promising renewal must be judged by the power they leave in ordinary people’s hands.
 
 ## 1. Community at the end of an age
 
@@ -164,6 +96,8 @@ And I want us to have some protection when those people turn out to be less ange
 
 Deneen understands why a life can feel empty even when it offers plenty of choices. In _Why Liberalism Failed_, he writes about ties built through shared joys and sorrows, gratitude, and obligations passed between generations. He recognizes that these ties take time to grow. [Deneen, 2018][deneen-why]
 
+His use of “liberalism” reaches beyond the Democratic Party to a tradition of individual rights, markets, and government by consent. His account of weakened community speaks to me. It does not settle what caused that loss or what should replace our present arrangements. I want stronger community alongside protections that let people disagree and replace failed leaders. [Deneen, 2018][deneen-why]
+
 That minute at nine in Lviv gives me a picture of what he means. Each person brought a private life to a shared act of remembrance. The city knew how to pause together.
 
 Think about what happens when someone in a family becomes ill. Somebody picks up a prescription. Someone else looks after the children. There are meals, phone calls, rides, and awkward changes of plan. The work falls unevenly, and people sometimes get on one another’s nerves. They keep showing up because the person matters to them.
@@ -176,9 +110,7 @@ That is where Deneen’s argument makes sense to me. Telling people to be better
 
 I do not dismiss that. A town needs jobs. Children need schools. Older people need care. Families need time together. Decisions made far beyond the family dinner table affect all of these things.
 
-There is an older warning here. Lenin argued that a society freed from class domination would first require a dictatorship of the proletariat to overcome the old ruling class. The eventual promise was freedom from coercive government; the immediate requirement was coercive power. [Lenin, 1917][lenin-state]
-
-Deneen seeks a different society. He values inherited institutions and describes electoral pressure as a way for ordinary people to hold leaders accountable. Those differences matter. [Deneen interview][deneen-hub] But his reliance on leaders who will use political power to cultivate a better social life raises a familiar question: what protects the people when their supposed guardians decide that they know best?
+Deneen seeks a different society. He values inherited institutions and describes electoral pressure as a way for ordinary people to hold leaders accountable. Those differences matter. [Deneen interview][deneen-hub] I am comparing the problem of accountability during a transition, not equating their ideologies or methods. What protects people when leaders claim greater power to build a better society and then decide they know best?
 
 The people I met in Poland and Ukraine helped me understand a belonging that survives disappointment with government. Their language, memories, and loyalties remained their own. That gives me a specific test for anyone promising to restore community: **can people reject their leaders’ vision of the good life and still retain the rights and practical means to build a different one?**
 
@@ -334,19 +266,19 @@ Even under that optimistic description, essential questions remain. Who would ow
 
 A promise of abundance does not settle those questions.
 
-**Dario Amodei**, in his October 2024 essay _Machines of Loving Grace_, described powerful AI as a:
+**Dario Amodei**, in his October 2024 essay _Machines of Loving Grace_, imagined powerful AI as a “country of geniuses in a datacenter”: systems that could perform skilled work at enormous scale and accelerate scientific progress. He described a hopeful possible future, including better health and living standards, while acknowledging that his predictions could be wrong. [Amodei, October 2024][amodei-promise]
 
-> “country of geniuses in a datacenter”
+His warnings deserve equal attention. In January 2026, he called for limits on AI companies’ connections to government. In June, he warned that neither governments nor companies could safely be given unchecked control over powerful AI. Both needed restraints. [Amodei, January 2026][amodei-risks]; [Amodei, June 2026][amodei-policy]
 
-He used that image to explain systems capable of performing many kinds of highly skilled work, acting independently, and accelerating scientific progress. His essay described a favorable possible future, including improvements in health and living standards. [Amodei, October 2024][amodei-promise]
+In February, he publicly refused to remove Anthropic’s restrictions on mass domestic surveillance and the use of its current systems in fully autonomous weapons. He argued that those systems were not reliable enough for that use. That refusal matters alongside the company’s defense and intelligence work. [Amodei, February 2026][amodei-defense]
 
-Amodei has also publicly argued for limits on ties between AI companies and government. In January 2026, he wrote:
+In September, he called for slowing the growth of AI’s capabilities so that safety work could catch up. He also committed Anthropic to bringing outside evaluators into the company, with access resembling that of its own safety staff and rights to publish their findings. He wrote:
 
-> “AI companies should be carefully watched, as should their connection to the government, which is necessary, but must have limits and boundaries.”
+> “we can’t redact findings just because they are unfavorable.”
 
-The surrounding discussion calls for accountability beyond ordinary corporate governance and warns about concentrated power and authoritarian uses of advanced AI. [Amodei, January 2026][amodei-risks]
+His proposal still allows information to be withheld for security, legal privilege, commercial sensitivity, or another party’s confidentiality. Reviewers would be able to say publicly when a deletion mattered to their conclusions. These are meaningful commitments. The essay itself does not establish how they have been implemented. The test is whether reviewers can obtain the evidence, report unwelcome findings, and resist pressure when money or a government relationship is at stake. [Amodei, September 2026][amodei-pace]
 
-In February 2026, he publicly refused to remove Anthropic’s restrictions on mass domestic surveillance and the use of its current AI systems in fully autonomous weapons. He argued that those systems were not reliable enough for that use. That refusal matters. A fair assessment must include it alongside the company’s defense and intelligence work. [Amodei, February 2026][amodei-defense]
+Sincere concern and commercial advantage can exist together. Rules a leading company can afford might also make it harder for others to compete. That possibility deserves scrutiny alongside the safety case. It does not establish why Amodei favors a slower pace. I want protections that remain effective when a company’s leadership or priorities change.
 
 **Sam Altman**, speaking with Bill Gates in an interview released in January 2024, described an ambition to:
 
@@ -372,21 +304,27 @@ The question for the public is how to make necessary protections durable. A comp
 
 ### 2.5 When a technology leader misjudges the stakes
 
-Jensen Huang’s written testimony for the Senate Banking Committee’s December 3, 2026 hearing gives the question of judgment a concrete face. Nvidia’s chief executive acknowledged that he “did not see clearly enough, until recently, NVIDIA’s place in geopolitics.”
+Jensen Huang’s December 3, 2026 appearance before the Senate Banking Committee brought the question of judgment into public view. Senator Elizabeth Warren accused Nvidia’s chief executive of lying to the public and investors about advanced chips reaching China. Those were serious allegations requiring investigation. They were not findings of guilt. [Official hearing][huang-hearing]; [Warren’s opening statement][huang-warren]
 
-He described years spent advancing technology and growing the company. The risk he said he now understood more clearly concerned the methods China and others might use to obtain restricted technology. He also described existing compliance work, stated his belief that Nvidia had not sold restricted chips to customers it believed would divert them to China, and promised cooperation with government inquiries. His statement is an admission of a gap in judgment; it does not settle the investigations. [Huang’s prepared testimony, December 3, 2026][huang-testimony]
+Huang’s prepared testimony acknowledged that he “did not see clearly enough, until recently, NVIDIA’s place in geopolitics.” He described years spent advancing technology and growing the company. He stated his belief that Nvidia had not sold restricted chips to customers it believed were diverting, or would divert, them to China, and promised to cooperate with government inquiries. His account deserves examination alongside the accusations. [Huang’s prepared testimony][huang-testimony]
+
+Committee chair Tim Scott took a concrete oversight step that day. He directed Nvidia and its board to preserve records concerning export compliance, government communications, internal investigations, and corporate decisions. He requested written confirmation by December 10. That gives Congress a specific demand to follow through on, beyond the exchanges at the hearing. [Scott’s preservation directive][huang-preservation]
+
+The account of Huang’s appearance brought back something I knew from my own working life. I saw technology leaders who were pleasant in public become arrogant and reckless behind closed doors, especially when they were challenged or did not get their way. As an aspiring technology leader, I behaved that way myself. I recognize the pattern because I was part of it. That experience does not establish what Huang knew about any particular shipment. It does explain why I am unwilling to treat technical brilliance, business success, or a reassuring public manner as sufficient evidence of sound judgment.
 
 The relationship between corporate and public authority deserves attention too. On November 23, Nvidia’s board announced that it had reinstated Huang after receiving input from senior U.S. government officials that reassured it about national-security risk. The same announcement said the board’s independent committee would continue its investigation. [Nvidia board announcement][huang-board]
 
 On November 30, Nvidia announced stronger compliance arrangements, including new leadership responsibilities and measures to check where certain customers’ chips were located. Announcing safeguards is a beginning. Their effectiveness must be independently examined. [Nvidia compliance announcement][huang-compliance]
 
-What protects the public when a leader’s confidence exceeds his understanding of the consequences? Building an extraordinarily successful company does not answer that question. The greater the company’s importance, the more people may have to live with the consequences of its mistakes.
+The follow-through matters more than a difficult day before Congress. Were the records preserved? Can investigators obtain the evidence they need? Can they publish findings even when those findings damage the company or embarrass its government allies? Will proven violations bring consequences, even if enforcement delays sales or costs influential people money?
 
-I want independent investigations with access to the evidence, consequences for proven violations, and oversight with the authority to require safer conduct. Those protections must hold when a company is enormously valuable, its products are difficult to replace, and its leaders have influential government contacts. Public safety cannot depend on those leaders recognizing their own blind spots in time.
+Those protections must hold when a company is enormously valuable and its products are difficult to replace. The public should not have to wait for a successful leader to recognize his own blind spots. Someone outside his control must have the authority and means to act when he does not.
 
 ### 2.6 The danger of concentrated power
 
-The evidence points to three immediate risks. Each can become more serious as AI systems acquire greater capability and wider use.
+Heather Cox Richardson describes a recurring American struggle over whether government serves ordinary people or those who have accumulated the most wealth. In her March 9, 2025 letter, she recalls how, as industrialists gained control of government, “people of all political parties once again came together to reclaim American democracy.” [Richardson, March 9, 2025][richardson-democracy] That history gives me reason to insist on a public voice in what comes next. A school, a small business, or a neighborhood should be able to benefit from AI without surrendering control over its affairs. The question is whether people can challenge the decisions that shape their lives.
+
+The contracts, data access, and political relationships described above point to three immediate risks. Each can become more serious as AI systems acquire greater capability and wider use.
 
 **First, combining information can increase the government’s ability to act against an individual while leaving that individual poorly equipped to challenge the result.** An incorrect record, a mistaken identity, or a misleading connection can become more consequential when it travels across systems.
 
@@ -412,17 +350,35 @@ Vance is one important example. Given the relationships described above, I want 
 
 The powers established during this transition may outlast the people introducing them. That makes enforceable protections a present responsibility.
 
-### 2.7 What Congress should establish
+### 2.7 Safety and the freedom to choose
+
+Imagine a local nonprofit using AI to organize its records and help its staff answer questions. I want it to have a choice of providers and a realistic chance to operate a suitable model itself. Its work should remain its own when a supplier changes its prices, its rules, or its priorities.
+
+Open-weight models make the model’s learned settings available to download and run independently. That can give people more control over their data and a model they can keep using. The UK AI Security Institute recognizes those benefits alongside the risks. [AISI, open models and cyber capabilities][aisi-open-cyber]
+
+The strongest safety objection deserves a direct answer. Copies of a released model cannot reliably be recalled. People can remove safeguards and adapt it for harmful purposes. A company operating an online service can suspend an abusive account or change its protections; the original developer cannot impose those changes on every independently operated copy. [AISI, open models and cyber capabilities][aisi-open-cyber]
+
+Keeping a nonprofit’s records on a securely managed local computer can protect its privacy. It does not tell us whether the same model could help someone else cause serious harm. Independently operating a Chinese-developed model also presents different questions about access to data from sending records to its developer’s website. Each arrangement needs scrutiny. [AISI, open models and cyber capabilities][aisi-open-cyber]
+
+Amodei’s published position leaves room for this distinction. In July 2026, he rejected blanket bans on open-weight models, recognized their benefits, and called for mandatory safety testing of sufficiently capable models whether their weights are public or private. [Amodei, July 2026][amodei-open]
+
+I want independent testing to determine what a model can actually help people do, including after its safeguards are modified. Where evidence shows exceptional danger, release conditions should reflect that danger. That could mean withholding a particular model from unrestricted download if independent tests show a serious danger that available safeguards cannot contain. The reasons should be public, and the decision should be open to independent review. AISI describes audits and staged access before unrestricted release among the available approaches, while acknowledging that safeguards cannot guarantee safety. [AISI, managing open-model risks][aisi-open-risks]
+
+My support for Chinese releases rests on the independence they can make possible. It must be tested against the particular model, its license, and its intended use. We also need affordable computing, access to testing, and licenses that permit practical independent operation. A downloadable model offers little independence to a community that cannot afford to run it.
+
+Safety rules must protect people while leaving a workable path for universities, smaller companies, and communities to participate. The largest suppliers should not acquire a permanent right to decide who else may build, operate, or examine the technology.
+
+### 2.8 What Congress should establish
 
 I would like my representatives to obtain clear, public answers to six questions:
 
-1. **Will people have meaningful alternatives to a few AI suppliers?** Examine whether investments, exclusive arrangements, and public contracts keep competing businesses, researchers, communities, and government agencies dependent on a small number of companies.
+1. **Will people have meaningful alternatives to a few AI suppliers?** Examine whether investments, exclusive arrangements, and public contracts keep competing businesses, researchers, communities, and government agencies dependent on a small number of companies. Make computing and safety testing affordable enough for smaller organizations to participate.
 
 2. **What information is being combined, and for what purposes?** Identify the government and commercial sources involved, who can access the resulting records, and what limits govern additional uses.
 
 3. **How can a person challenge a harmful error or decision?** Establish usable procedures for correction, appeal, and remedy, with clear responsibility for acting on complaints.
 
-4. **Who independently examines these systems?** Provide oversight capable of investigating misuse, testing consequential claims about accuracy, and reporting findings without depending entirely on the supplier or the agency being examined.
+4. **Who independently examines these systems?** Require independent safety tests for sufficiently capable models, whether their weights are public or private, including tests of foreseeable harmful modifications before open release. Provide oversight capable of investigating misuse, checking consequential claims about accuracy, and reporting findings without depending entirely on the supplier or the agency being examined. Restrictions should follow demonstrated risks and leave a workable path for smaller developers to meet them.
 
 5. **Can the government replace a supplier without losing control of essential operations?** Examine contracts for access to records, inspection rights, continuity, and the practical ability to move to another provider.
 
@@ -432,7 +388,7 @@ Those questions apply to every administration and every supplier.
 
 The test is whether ordinary people retain an effective way to challenge power when the people exercising it believe they are right.
 
-### 2.8 What I want us to keep
+### 2.9 What I want us to keep
 
 I am not looking for a world with no government. A neighbor can drive you to the hospital, but neighbors cannot take the place of the hospital. A community can care deeply about its children and still need a functioning school system. People need protection from powerful businesses as well as from bad officials.
 
@@ -485,6 +441,9 @@ The travel scenes draw on my own accounts of the trip. The pension example is hy
   electoral pressure.
 
 - The Who, [“Won’t Get Fooled Again,” official site][the-who].
+
+- Heather Cox Richardson, [“March 9, 2025,” _Letters from an American_][richardson-democracy],
+  on concentrated wealth, political power, and democratic responses.
 
 ### Social media, community, and platform control
 
@@ -560,6 +519,16 @@ The travel scenes draw on my own accounts of the trip. The pension example is hy
 - Dario Amodei, [statement on military-use negotiations and restrictions,
   February 26, 2026][amodei-defense].
 
+- Dario Amodei, [“Policy on the AI Exponential,” June 2026][amodei-policy],
+  particularly the discussion of state power and civil liberties.
+
+- Dario Amodei, [“Our position on open-weights models,” July 27,
+  2026][amodei-open].
+
+- Dario Amodei, [“We Must Pace the Frontier,” September 2026][amodei-pace],
+  including the proposed access and publication rights for outside evaluators
+  and the stated exceptions.
+
 - Sam Altman and Bill Gates, [_Unconfuse Me_, episode 6, released January 11,
   2024; official transcript, particularly page 9][altman-gates].
 
@@ -578,9 +547,23 @@ The travel scenes draw on my own accounts of the trip. The pension example is hy
   December 3, 2026, particularly pages 2–3][huang-testimony]; [official hearing
   page][huang-hearing].
 
+- Senator Elizabeth Warren, [opening statement at the Huang hearing,
+  December 3, 2026][huang-warren]; Senator Tim Scott, [document-preservation
+  directive to Nvidia, December 3, 2026][huang-preservation].
+
 - Nvidia, [board announcement reinstating Huang, November 23,
   2026][huang-board], and [expanded compliance programs, November 30,
   2026][huang-compliance].
+
+### Open models, safety, and independent operation
+
+- UK AI Security Institute, [“How Far Behind the Frontier are Leading Open
+  Weight Models on Cyber?”][aisi-open-cyber], particularly its discussion of
+  independent operation, privacy, safeguards, and the limits of its tests.
+
+- UK AI Security Institute, [“Managing risks from increasingly capable
+  open-weight AI systems”][aisi-open-risks], particularly the discussion of
+  full-access audits, staged release, and safeguards that can be removed.
 
 ### Poland and Ukraine
 
@@ -642,3 +625,11 @@ The travel scenes draw on my own accounts of the trip. The pension example is hy
 [meta-annual]: https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm
 [apple-dma]: https://www.apple.com/legal/dma/
 [ftc-social-media]: https://www.ftc.gov/system/files/ftc_gov/pdf/Social-Media-6b-Report-9-11-2024.pdf
+[amodei-policy]: https://darioamodei.com/post/policy-on-the-ai-exponential
+[amodei-open]: https://www.anthropic.com/news/position-open-weights-models
+[amodei-pace]: https://darioamodei.com/post/we-must-pace-the-frontier
+[aisi-open-cyber]: https://www.aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber
+[aisi-open-risks]: https://www.aisi.gov.uk/blog/managing-risks-from-increasingly-capable-open-weight-ai-systems
+[huang-warren]: https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-jensen-huang-hearing
+[huang-preservation]: https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf
+[richardson-democracy]: https://heathercoxrichardson.substack.com/p/march-9-2025
