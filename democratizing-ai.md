@@ -1,3 +1,16 @@
+---
+title: Democratizing Artificial Intelligence
+subtitle: Shared Knowledge, Practical Independence, Enforceable Accountability, and Distributed Power
+type: congressional-letter
+status: draft
+review_ready: true
+publication_ready: false
+recipients:
+  - Senator Maria Cantwell
+  - Senator Patty Murray
+  - Representative Kim Schrier
+---
+
 # Democratizing Artificial Intelligence: Knowledge as a Commons, Enforceable Accountability, and Distributed Power
 
 **To:** Senator Maria Cantwell, Senator Patty Murray, and Representative Kim Schrier  

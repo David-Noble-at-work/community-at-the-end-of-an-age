@@ -1,3 +1,11 @@
+---
+title: Community at the End of an Age
+status: draft
+review_ready: false
+publication_ready: false
+revision_required: substantial
+---
+
 # Community and Power at the End of an Age
 
 _Technology, trust, and the life we share._
