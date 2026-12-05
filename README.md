@@ -1,10 +1,10 @@
 ## [Democratizing Artificial Intelligence](democratizing-ai.md)
 
-** Shared Knowledge, Practical Independence, Enforceable Accountability, and Distributed Power**
+**Shared Knowledge, Practical Independence, Enforceable Accountability, and Distributed Power**
 
 An open letter by David Noble to Senators Maria Cantwell and Patty Murray and Representative Kim Schrier, calling on Congress to establish a legal and institutional framework that makes artificial intelligence a broadly shared human capability rather than a source of concentrated corporate power.
 
-## The argument
+### The argument
 
 Humanity's accumulated knowledge is a common inheritance, developed over thousands of years through discovery, invention, creativity, and shared experience.
 
@@ -22,7 +22,7 @@ Current law permits proprietary control over trained AI models. I am proposing t
 
 A commons does not mean unrestricted access to every capability. Shared resources can have enforceable rules, particularly when their misuse presents serious dangers.
 
-## Four principles of democratized AI
+### Four principles of democratized AI
 
 1. **Shared Knowledge.** Recognize humanity's accumulated knowledge as a commons. Establish legal protections against permanently enclosing broadly useful AI capabilities within exclusive corporate control, while preserving legitimate rights in original creations and private information.
 
