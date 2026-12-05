@@ -1,4 +1,4 @@
-# Democratizing Artificial Intelligence
+# [Democratizing Artificial Intelligence](democratizing-ai.md)
 
 **Shared Knowledge, Practical Independence, Enforceable Accountability, and Distributed Power**
 
@@ -38,7 +38,7 @@ A commons does not mean unrestricted access to every capability. Shared resource
 
 The purpose of democratization is not to prevent commercial innovation. It is to ensure that innovation serves humanity without transferring control of humanity's collective knowledge and future to a small number of private owners.
 
-## Community and Power at the End of an Age
+## [Community and Power at the End of an Age](community-at-the-end-of-an-age.md)
 
 The accompanying essay examines the relationship between community, concentrated power, and the freedom of ordinary people to govern their own lives. It draws on experiences in Poland and Ukraine, political philosophy, and the growing influence of technology over economic and public life.
 
