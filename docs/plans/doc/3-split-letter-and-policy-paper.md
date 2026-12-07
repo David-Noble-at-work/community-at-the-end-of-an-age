@@ -16,7 +16,7 @@ David Noble owns and reviews the [letter and policy paper split](https://github.
 
 Keep the existing address and salutation, the four opening paragraphs, the five requested outcomes in full, the three individual questions, the closing appeal, and the signature in the letter. Move the paragraph beginning “Senator Cantwell, your October 2026 framework” immediately before her question. Move the paragraph beginning “I have worked in software since 1995” immediately before the invitation to speak with staff.
 
-The [companion paper](../../../democratizing-ai-policy-paper.md) opens with “1. Democratize AI while protecting the public” and continues through the final paragraph of section 2. Retain the order of the analysis, with the two paragraphs specified above placed in the letter. Keep the market-capitalization methodology in the paper. Give each document its own cited notes, keeping the full text of each note and the existing source headings where applicable.
+The [companion paper](../../../democratizing-ai-policy.md) opens with “1. Democratize AI while protecting the public” and continues through the final paragraph of section 2. Retain the order of the analysis, with the two paragraphs specified above placed in the letter. Keep the market-capitalization methodology in the paper. Give each document its own cited notes, keeping the full text of each note and the existing source headings where applicable.
 
 Retain the letter at its existing address. Use the existing title in the paper’s metadata and add a link beside the letter in the [repository index](../../../README.md). The editorial change requires no separate design. Moving complete paragraphs preserves the author’s wording and avoids writing new transitions.
 
@@ -38,3 +38,9 @@ On 2026-12-06 David asked for short introductions that invite congressional staf
 After reading the pushed index, David asked for an opening and descriptions closer to the articles’ voice. The revision draws directly on his comparison of knowledge to air and oceans, his vision of an inventor with an independently controlled AI, his standard for enforcing the law, and the minute of silence in Lviv.
 
 David clarified that Big Tech’s scale and the dependence of businesses and public agencies on its infrastructure form a second claim. The opening gives the paper’s dated combined valuation, explains how supplier dependence affects competition and enforcement, and calls for structural limits. The paper entry names the evidence and the proposed remedies.
+
+## Current owner review
+
+David requested the four-pillar reading guide and a direct link to the unfinished community essay with a prominent draft warning. The letter now links to the supporting paper after the signature. The guide restores the author's AI-assistance disclosure and presents the original Lviv painting at 380 pixels wide.
+
+The candidate was checked against `e498426` on `main`. All 62 original body paragraphs, all 19 source notes, and the market-capitalization method match byte for byte. All 20 citation references resolve within their documents in rendered Markdown. The essay, image, and license match the originals. The candidate awaits David’s review and separate delivery authorization.

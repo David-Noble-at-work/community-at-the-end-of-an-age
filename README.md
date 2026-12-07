@@ -1,32 +1,35 @@
 # Democratizing Artificial Intelligence
 
-Knowledge is humanity’s common inheritance, much like the air we breathe and the oceans we share. A company deserves to profit from the machine it builds. Does owning that machine entitle it to decide what the rest of us may build with five thousand years of human discovery? I believe Congress should answer no.
+**Common Inheritance · Independent Capability · Binding Accountability · Distributed Control**
 
-On December 2, 2026, seven major U.S. technology companies had a combined market value above $22 trillion. Control of chips, computing power, and models gives suppliers leverage over who competes and who captures the rewards. A government that depends on a supplier to keep public services running may hesitate to enforce the law against it. Congress must impose structural limits on that power if we are to govern ourselves.
+As AI transforms the economy, government, and our everyday lives, who should control it? If your business depends on a model its supplier can switch off tomorrow, that supplier has a say in whether you can open your doors.
 
-**The open letter and companion policy paper are ready for review.**
+**Access is not independence.**
 
-## An open letter to Congress
+**[Open letter to Congress](democratizing-ai.md)** — Five requests for Washington’s delegation.
 
-I want anyone with a product in mind to be able to build it with an AI they control. I ask Senators Maria Cantwell and Patty Murray and Representative Kim Schrier to secure that freedom in law, protect creators, and hold AI executives accountable. [Read the five requests in the open letter](democratizing-ai.md).
+**[Supporting policy proposal](democratizing-ai-policy.md)** — The evidence and proposed safeguards.
 
-## The companion policy paper
+## Four pillars
 
-Several of Anthropic’s suppliers also own shares in it. A federal agency cited the difficulty of replacing Palantir’s software as a reason to keep using it. I argue for enforcing competition law, scrutinizing exclusive supply deals, and writing public contracts that give agencies a real choice of suppliers. [Read the policy paper](democratizing-ai-policy-paper.md).
+- **Common Inheritance.** Knowledge belongs to humanity. Congress should establish a legal framework for AI as a governed technological commons that protects creators’ rights and personal privacy.
+- **Independent Capability.** People need open-weight models, affordable computing, usable licenses, and infrastructure they control to develop and run AI themselves.
+- **Binding Accountability.** Independent regulators must be able to test safety claims, investigate harm, and enforce consequences for corporations and the individuals responsible.
+- **Distributed Control.** Businesses and public agencies must be free to change suppliers. No company should become so indispensable that customers can never leave or government hesitates to enforce the law.
 
-## Community and Power at the End of an Age
+## From Lviv
 
-**This essay needs substantial revision and is not ready for review.**
+[Community and Power at the End of an Age](community-at-the-end-of-an-age.md) is an unfinished draft. **NOT READY FOR REVIEW.**
 
-At nine in Lviv, two drumsticks tapping called the city to remember its dead. I think of those people when I look at the village in this painting. Those are the lives government is supposed to serve.
+I bought this painting in Lviv. When I look at the village beneath the two angels, I think of the people I met there.
 
 <p align="center">
-  <img
-    src="comparative-study.png"
-    alt="My Lviv painting: two angels over a village"
-    width="900"
-    border="1">
+  <img src="comparative-study.png" alt="My Lviv painting: two angels over a village" width="380" border="1">
 </p>
+
+## AI assistance
+
+I used ChatGPT extensively for research, drafting, revision, and source checks on the essay and its congressional cover letter. Codex helped separate the policy paper from the letter, verify the original passages, and edit this guide. The firsthand experiences are mine. I take responsibility for what I publish.
 
 ## License
 

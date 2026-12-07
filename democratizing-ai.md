@@ -64,6 +64,8 @@ Sincerely,
 
 David Noble
 
+*[Supporting policy proposal and evidence](democratizing-ai-policy.md)*
+
 ---
 
 ## Sources and methodology
