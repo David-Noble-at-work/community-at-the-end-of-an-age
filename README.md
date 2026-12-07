@@ -1,56 +1,35 @@
-## Democratizing Artificial Intelligence
+# Democratizing Artificial Intelligence
 
-**Shared Knowledge, Practical Independence, Binding Accountability, and Distributed Power**
+**Common Inheritance · Independent Capability · Binding Accountability · Distributed Control**
 
-An open letter by David Noble to Senators Maria Cantwell and Patty Murray and Representative Kim Schrier, calling on Congress to establish a legal and institutional framework that makes artificial intelligence a broadly shared human capability rather than a source of concentrated corporate power.
+As AI transforms the economy, government, and our everyday lives, who should control it? If your business depends on a model its supplier can switch off tomorrow, that supplier has a say in whether you can open your doors.
 
-### The argument
+**Access is not independence.**
 
-Humanity's accumulated knowledge is a common inheritance, developed over thousands of years through discovery, invention, creativity, and shared experience.
+**[Open letter to Congress](democratizing-ai.md)** — Five requests for Washington’s delegation.
 
-**Knowledge is a commons. It is not the exclusive property of any corporation, government, or individual.**
+**[Supporting policy proposal](democratizing-ai-policy.md)** — The evidence and proposed safeguards.
 
-American copyright law already recognizes part of this distinction: facts, ideas, principles, and discoveries cannot themselves be copyrighted, although original expressions of them can be protected under [17 U.S.C. § 102(b)](https://www.law.cornell.edu/uscode/text/17/102).
+## Four pillars
 
-Artificial intelligence raises a new question: **Can a corporation acquire exclusive control over broadly useful capabilities derived from humanity's accumulated knowledge simply because it possesses the machinery to encode that knowledge in a model?**
+- **Common Inheritance.** Knowledge belongs to humanity. Congress should establish a legal framework for AI as a governed technological commons that protects creators’ rights and personal privacy.
+- **Independent Capability.** People need open-weight models, affordable computing, usable licenses, and infrastructure they control to develop and run AI themselves.
+- **Binding Accountability.** Independent regulators must be able to test safety claims, investigate harm, and enforce consequences for corporations and the individuals responsible.
+- **Distributed Control.** Businesses and public agencies must be free to change suppliers. No company should become so indispensable that customers can never leave or government hesitates to enforce the law.
 
-I believe Congress should answer no.
+## From Lviv
 
-Corporations can develop models, own computing infrastructure, and earn money from research, engineering, training, hosting, and services. Their contributions have real value. But creating the machinery that makes knowledge useful should not confer exclusive ownership of humanity's intellectual inheritance.
+[Community and Power at the End of an Age](community-at-the-end-of-an-age.md) is an unfinished draft. **NOT READY FOR REVIEW.**
 
-Current law permits proprietary control over trained AI models. I am proposing that Congress establish a different framework: **AI as a governed technological commons**, with rights to independent use and development, protections for creators and personal information, and independently administered safety requirements.
-
-A commons does not mean unrestricted access to every capability. Shared resources can have enforceable rules, particularly when their misuse presents serious dangers.
-
-### Four principles of democratized AI
-
-1. **Shared Knowledge.** Recognize humanity's accumulated knowledge as a commons. Establish legal protections against permanently enclosing broadly useful AI capabilities within exclusive corporate control, while preserving legitimate rights in original creations and private information. Corporations pay for oil and mineral rights. Commercial entities should pay similarly for the right to profit from models that package the accumulated knowledge of mankind.
-
-2. **Practical Independence.** Make it possible for individuals, universities, businesses, and communities to develop, operate, modify, and maintain AI independently through open-weight models, affordable computing, usable licenses, and shared infrastructure. It should be possible for any person with an idea to develop that idea and manufacture products with help from an agent that they alone control. My vision is Bill Gates’s taken into the age of AI. It is a vision of an agentic computer on every desk and in every home." This was the core goal behind the early push to make personal computers affordable, accessible, and powered by hardware and software. It is apropos at this moment in time.
-   
-4. **Binding Accountability.** Establish independent safety standards, meaningful oversight, and enforceable consequences for misconduct by corporations and the individuals who direct them. Neither technological achievement nor economic importance should confer immunity.
-
-5. **Distributed Power.** Prevent a handful of corporations from controlling the essential infrastructure of AI, capturing its economic benefits, or making governments and communities dependent on their continuing permission.
-
-**Access is not independence.** Affordable access to corporate AI services is not equivalent to the freedom to develop and operate AI without those corporations.
-
-The purpose of democratization is not to prevent commercial innovation. It is to ensure that innovation serves humanity without transferring control of humanity's collective knowledge and future to a small number of private owners.
-
-#### [Read the letter: Democratizing Artificial Intelligence](democratizing-ai.md)
-
-## Community and Power at the End of an Age
-
-The accompanying essay examines the relationship between community, concentrated power, and the freedom of ordinary people to govern their own lives. It draws on experiences in Poland and Ukraine, political philosophy, and the growing influence of technology over economic and public life.
-
-The painting below, purchased in Lviv, represents the kind of community that government and technology should serve—not control.
+I bought this painting in Lviv. When I look at the village beneath the two angels, I think of the people I met there.
 
 <p align="center">
-  <img
-    src="comparative-study.png"
-    alt="My Lviv painting: two angels over a village"
-    width="900"
-    border="1">
+  <img src="comparative-study.png" alt="My Lviv painting: two angels over a village" width="380" border="1">
 </p>
+
+## AI assistance
+
+I used ChatGPT extensively for research, drafting, revision, and source checks on the essay and its congressional cover letter. Codex helped separate the policy paper from the letter, verify the original passages, and edit this guide. The firsthand experiences are mine. I take responsibility for what I publish.
 
 ## License
 
