@@ -1,22 +1,24 @@
 # Democratizing Artificial Intelligence
 
-I have worked in Big Tech since 1998. For me, the case for democratizing AI begins with the freedom to govern ourselves. Can a government enforce the law against a company it depends on to keep public services running?
+Knowledge is humanity’s common inheritance, much like the air we breathe and the oceans we share. A company deserves to profit from the machine it builds. Does owning that machine entitle it to decide what the rest of us may build with five thousand years of human discovery? I believe Congress should answer no.
+
+On December 2, 2026, seven major U.S. technology companies had a combined market value above $22 trillion. Control of chips, computing power, and models gives suppliers leverage over who competes and who captures the rewards. A government that depends on a supplier to keep public services running may hesitate to enforce the law against it. Congress must impose structural limits on that power if we are to govern ourselves.
 
 **The open letter and companion policy paper are ready for review.**
 
 ## An open letter to Congress
 
-AI draws on knowledge that took generations to build. I ask Senators Maria Cantwell and Patty Murray and Representative Kim Schrier what Congress will do to ensure that universities, small businesses, and communities can run AI without a dominant supplier’s permission. [Read the five requests in the open letter](democratizing-ai.md).
+I want anyone with a product in mind to be able to build it with an AI they control. I ask Senators Maria Cantwell and Patty Murray and Representative Kim Schrier to secure that freedom in law, protect creators, and hold AI executives accountable. [Read the five requests in the open letter](democratizing-ai.md).
 
 ## The companion policy paper
 
-In 2025, U.S. Immigration and Customs Enforcement cited the difficulty of replacing Palantir’s software as a reason to keep using it. I examine that procurement record alongside the investments that tie AI developers to their suppliers of chips and computing power. What would it take for a public institution to run a system it can inspect, maintain, and replace? [Read the policy paper](democratizing-ai-policy-paper.md).
+Several of Anthropic’s suppliers also own shares in it. A federal agency cited the difficulty of replacing Palantir’s software as a reason to keep using it. I argue for enforcing competition law, scrutinizing exclusive supply deals, and writing public contracts that give agencies a real choice of suppliers. [Read the policy paper](democratizing-ai-policy-paper.md).
 
 ## Community and Power at the End of an Age
 
 **This essay needs substantial revision and is not ready for review.**
 
-In Lviv, a couple I had just met made room for me at their table. That evening and the village in the painting I brought home helped me put into words what I want a government to protect.
+At nine in Lviv, two drumsticks tapping called the city to remember its dead. I think of those people when I look at the village in this painting. Those are the lives government is supposed to serve.
 
 <p align="center">
   <img

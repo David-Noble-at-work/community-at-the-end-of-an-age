@@ -25,6 +25,7 @@ Retain the letter at its existing address. Use the existing title in the paper�
 - [x] Split the prose and notes. Compare both documents to the original at the byte level, counting each body paragraph and footnote definition exactly once. Check the two paragraph placements, the order of both documents, and the placement of the methodology.
 - [x] Add the index link and verify both destinations. Check that each footnote reference has exactly one definition in the same document and that each definition is cited.
 - [x] Shorten the index to three entries. Link the two works ready for review and mark the community essay as needing substantial revision. Verify the rendered review labels, links, and painting.
+- [x] Revise the opening and article descriptions after owner review. Ground the opening in the author’s argument about knowledge as a common inheritance, and state the independent case for structural limits on corporate power over markets and government.
 
 ## Approval and completion
 
@@ -33,3 +34,7 @@ On 2026-12-06 David directed “go” after reviewing the paragraph placements a
 Compared with the original at `e498426`, the letter contains 23 original body paragraphs and the policy paper contains 39. A byte-for-byte comparison accounted for all 62 exactly once, as well as the full text of all 19 footnote definitions and the market-capitalization methodology. The five congressional requests and both specified paragraph placements were checked in order. Rendering the Markdown with Pandoc verified all 20 footnote references and their internal links, including the repeated citation in the paper. Both index links resolve. Implementation and verification are complete in the issue worktree. David requested a commit and branch push for his review.
 
 On 2026-12-06 David asked for short introductions that invite congressional staff and general readers into the two review-ready pieces. He asked for a punchy, measured critique grounded in the freedom to govern ourselves. He requested a brief, unlinked entry for the essay while it undergoes substantial revision. Both article links and their review status were verified in the rendered index. The essay entry has no link. The painting and license were preserved.
+
+After reading the pushed index, David asked for an opening and descriptions closer to the articles’ voice. The revision draws directly on his comparison of knowledge to air and oceans, his vision of an inventor with an independently controlled AI, his standard for enforcing the law, and the minute of silence in Lviv.
+
+David clarified that Big Tech’s scale and the dependence of businesses and public agencies on its infrastructure form a second claim. The opening gives the paper’s dated combined valuation, explains how supplier dependence affects competition and enforcement, and calls for structural limits. The paper entry names the evidence and the proposed remedies.
