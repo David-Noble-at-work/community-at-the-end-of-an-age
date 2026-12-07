@@ -2,20 +2,20 @@
 
 **Common Inheritance · Independent Capability · Binding Accountability · Distributed Control**
 
-As AI transforms the economy, government, and our everyday lives, who should control it? If your business depends on a model its supplier can switch off tomorrow, that supplier has a say in whether you can open your doors.
+As AI transforms the economy, government, and our everyday lives, who should control it? Imagine a public library using AI to help readers search its local archives. If the company providing that service closes tomorrow, will the library have a copy of the model it can run on its own computers?
 
 **Access is not independence.**
 
 **[Open letter to Congress](democratizing-ai.md)** — Five requests for Washington’s delegation.
 
-**[Supporting policy proposal](democratizing-ai-policy.md)** — The evidence and proposed safeguards.
+**[Supporting policy proposal](democratizing-ai-policy.md)** — What it takes to run a model locally, why commercial developers owe a public royalty, and who should oversee safety.
 
 ## Four pillars
 
-- **Common Inheritance.** Knowledge belongs to humanity. Congress should establish a legal framework for AI as a governed technological commons that protects creators’ rights and personal privacy.
-- **Independent Capability.** People need open-weight models, affordable computing, usable licenses, and infrastructure they control to develop and run AI themselves.
+- **Common Inheritance.** What humanity has learned belongs to all of us. Training a model on that inheritance gives no company an exclusive claim to it. A company that turns the human record into a commercial model should pay a public royalty. Congress should protect creators’ rights and personal privacy as it establishes this commons.
+- **Independent Capability.** A model’s weights are the values it learns during training. Everyone should have the right to obtain them free of charge and to run, adapt, and share the model. Usable licenses, affordable computing, and technical skills put that right within reach.
 - **Binding Accountability.** Independent regulators must be able to test safety claims, investigate harm, and enforce consequences for corporations and the individuals responsible.
-- **Distributed Control.** Businesses and public agencies must be free to change suppliers. No company should become so indispensable that customers can never leave or government hesitates to enforce the law.
+- **Distributed Control.** You should be able to choose no AI service provider at all. When a model on your own computer does the work you need, you decide whether a subscription is worth buying. A public agency needs that same freedom to enforce the law against a supplier while keeping services running.
 
 ## From Lviv
 
@@ -29,7 +29,7 @@ I bought this painting in Lviv. When I look at the village beneath the two angel
 
 ## AI assistance
 
-I used ChatGPT extensively for research, drafting, revision, and source checks on the essay and its congressional cover letter. Codex helped separate the policy paper from the letter, verify the original passages, and edit this guide. The firsthand experiences are mine. I take responsibility for what I publish.
+I used ChatGPT extensively for research, drafting, revision, and source checks on the essay and its congressional cover letter. Codex helped separate the letter and policy paper, revise the proposal on model weights, check sources, and edit this guide. The firsthand experiences are mine. I take responsibility for what I publish.
 
 ## License
 
