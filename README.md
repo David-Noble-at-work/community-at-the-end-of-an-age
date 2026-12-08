@@ -10,6 +10,8 @@ As AI transforms the economy, government, and our everyday lives, who should con
 
 **[Supporting policy proposal](democratizing-ai-policy.md)** — What it takes to run a model locally, why commercial developers owe a public royalty, and who should oversee safety.
 
+What have I overlooked? I welcome objections, evidence, and suggestions that would strengthen the proposal. If you have feedback or would like to co-sign the letter to Congress, email me at David@thenobles.us.
+
 ## Four pillars
 
 - **Common Inheritance.** What humanity has learned belongs to all of us. Training a model on that inheritance gives no company an exclusive claim to it. A company that turns the human record into a commercial model should pay a public royalty. Congress should protect creators’ rights and personal privacy as it establishes this commons.
