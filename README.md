@@ -19,16 +19,6 @@ What have I overlooked? I welcome objections, evidence, and suggestions that wou
 - **Binding Accountability.** Independent regulators must be able to test safety claims, investigate harm, and enforce consequences for corporations and the individuals responsible.
 - **Public Trust Governance.** Shared resources require public stewardship. You should be able to choose no AI service provider at all. When a model on your own computer does the work you need, you decide whether a subscription is worth buying. A public agency needs that same freedom to enforce the law against a supplier while keeping services running.
 
-## From Lviv
-
-[Community and Power at the End of an Age](community-at-the-end-of-an-age.md) is an unfinished draft. **NOT READY FOR REVIEW.**
-
-I bought this painting in Lviv. When I look at the village beneath the two angels, I think of the people I met there.
-
-<p align="center">
-  <img src="comparative-study.png" alt="My Lviv painting: two angels over a village" width="380" border="1">
-</p>
-
 ## AI assistance
 
 I used ChatGPT extensively for research, drafting, revision, and source checks on the essay and its congressional cover letter. Codex helped separate the letter and policy paper, revise the proposal on model weights, check sources, and edit this guide. The firsthand experiences are mine. I take responsibility for what I publish.
