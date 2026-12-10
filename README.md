@@ -14,10 +14,10 @@ What have I overlooked? I welcome objections, evidence, and suggestions that wou
 
 ## Four pillars
 
-- **Common Inheritance.** What humanity has learned belongs to all of us. Training a model on that inheritance gives no company an exclusive claim to it. A company that turns the human record into a commercial model should pay a public royalty. Congress should protect creators’ rights and personal privacy as it establishes this commons.
-- **Open Weights.** A model’s weights are the values it learns during training. Everyone should have the right to obtain them free of charge and to run, adapt, and share the model. Usable licenses, affordable computing, and technical skills put that right within reach.
+- **Common Inheritance.** What humanity has learned belongs to all of us. Training a model on that inheritance gives no company an exclusive claim to it. A company that commercially exploits the human record, by selling model access, APIs, or paid AI products, should pay a public royalty. Congress should protect creators’ rights and personal privacy as it establishes this commons.
+- **Open Weights.** A model’s weights are the values it learns during training. Everyone should have the right to obtain them free of charge for personal, civic, and internal use. Clear licenses, affordable computing, and technical skills put that right within reach.
 - **Binding Accountability.** Independent regulators must be able to test safety claims, investigate harm, and enforce consequences for corporations and the individuals responsible.
-- **Public Trust Governance.** You should be able to choose no AI service provider at all. When a model on your own computer does the work you need, you decide whether a subscription is worth buying. A public agency needs that same freedom to enforce the law against a supplier while keeping services running.
+- **Public Trust Governance.** Shared resources require public stewardship. You should be able to choose no AI service provider at all. When a model on your own computer does the work you need, you decide whether a subscription is worth buying. A public agency needs that same freedom to enforce the law against a supplier while keeping services running.
 
 ## From Lviv
 
