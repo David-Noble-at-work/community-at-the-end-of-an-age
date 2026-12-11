@@ -21,9 +21,9 @@ From: David Noble, Washington's 8th Congressional District
 
 Dear Senators Cantwell, Murray, and Warren, and Representative Schrier,
 
-Artificial intelligence should strengthen self-government and shared prosperity. I ask Congress to secure our share of the wealth AI creates and our right to decide for ourselves how to use it.
+I ask Congress to secure our share of the wealth AI creates and our right to decide for ourselves how to use it.
 
-When OpenAI announced its founding in 2015, it said artificial intelligence should be “as broadly and evenly distributed as possible.” Sam Altman told *Wired* that the AI the nonprofit hoped to build would be “freely owned by the world.” The following year, Elon Musk told Altman that one reason they had founded OpenAI was to keep a single company or a small group of people from controlling advanced AI.[^openai-founding][^altman-founding][^musk-founding] Eleven years later, those same companies still decide how much power to share, and they have chosen to keep most of it. It is time to put their original promise into law.
+When OpenAI announced its founding in 2015, it said artificial intelligence should be “as broadly and evenly distributed as possible.” Sam Altman told *Wired* that the AI the nonprofit hoped to build would be “freely owned by the world.” The following year, Elon Musk told Altman that one reason they had founded OpenAI was to keep a single company or a small group of people from controlling advanced AI.[^openai-founding][^altman-founding][^musk-founding] Eleven years later, with a handful of companies still deciding how much power to share, Congress should give that founding ambition the force of law.
 
 **Common Inheritance.** Require a public royalty on commercial AI revenue. Developers deserve a return on the cost and work of training a model, just as creators deserve consent and compensation and individuals deserve privacy. At the same time, every commercial model is built on centuries of shared human knowledge and public writing, and the public deserves a direct financial return from that inheritance.[^human-record]
 
@@ -63,7 +63,7 @@ I am writing to my Washington delegation and to Senator Warren because her overs
 
 I have written software since 1995 and worked inside Big Tech since 1998. Time and again, I have watched executives treat technical success as an excuse to ignore rules they force on everyone else. When the only people with the power to stop an abuse are the ones profiting from it, self-regulation is a dead end.
 
-Please identify the measures you support, the gaps you see, and the steps you intend to take. I would welcome a discussion with your staff and a chance to contribute my experience.
+Please identify the measures you support, the gaps you see, and the steps you intend to take. Will you introduce or cosponsor legislation requiring a public royalty on commercial AI sales? I would welcome a discussion with your staff and a chance to contribute my experience.
 
 Please put these four principles into law so that the public shares in the wealth AI generates—and retains the right to decide how it is used.
 
