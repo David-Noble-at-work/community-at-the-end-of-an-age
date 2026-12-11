@@ -12,7 +12,7 @@ publication_ready: false
 
 **Common Inheritance · Open Weights · Binding Accountability · Public Trust Governance**
 
-A public library that builds a search tool for its local archives should be able to keep it running if the vendor closes. For that to happen, the library needs a usable copy of the model, the legal right to adapt it, and people and equipment to operate it. Its patrons also need someone independent of the vendor who can investigate harm. The [congressional letter](democratizing-ai.md) asks for those rights and institutions. This paper explains how they would work.
+Who will control AI, who will benefit, and who will bear its costs? In my [letter to Congress](democratizing-ai.md), I ask for a public share of the wealth AI creates and the freedom to put it to work on our own terms. Consider a library whose archivists teach a search tool to recognize the old names of local streets. The library should be able to keep the model its staff improved and choose where to run it. Its patrons need someone independent of the supplier who can investigate harm. A public royalty on commercial AI sales should help pay for the library’s computing time and for independent safety tests.
 
 ## 1. Democratize AI while protecting the public
 
@@ -22,7 +22,7 @@ A public library that builds a search tool for its local archives should be able
 
 ### Common Inheritance
 
-Artificial intelligence draws upon more than 5,000 years of recorded human knowledge and an even longer history of discovery, invention, and shared experience.
+AI draws on a human record more than 5,500 years in the making. Long before writing, people kept accounts with clay tokens. Discovery, invention, and shared experience reach further back still.[^human-record]
 
 Knowledge is humanity's common inheritance, much like the air we breathe and the oceans we share. It is not the exclusive property of the corporations that develop machines to use it.
 
@@ -34,6 +34,8 @@ The founders of OpenAI raised the question of who would control the technology. 
 
 A company that drills for oil under a federal lease pays a royalty on its production.[^oil-royalty] I propose a public royalty on the revenue a developer earns from selling model access, API calls, or paid AI products, even when it financed the training itself. A resident using a model at home, a library serving its patrons, and a business running a model for its own internal work would owe nothing for that use. Congress should define covered revenue and exemptions, set the rate, and require an independent audit and a public account of receipts and spending.
 
+Why collect a royalty on sales? In fiscal 2026 Oracle earned $10 billion more in revenue than the year before and ended the year with about 21,000 fewer full-time employees worldwide. Oracle says its own use of AI contributed to workforce reductions. Its filings do not say how many jobs AI displaced.[^oracle-workforce] A company can earn more while fewer people draw a paycheck. A royalty on covered AI sales would give the public a return even when the next sale creates no job.
+
 That payment would settle no author's claim. Congress should protect creators’ rights to consent and compensation for the use of their work, require developers to disclose how they obtained training material, and give people a remedy for misuse of personal information. A public right to the weights gives no one a right to publish a person's private records.
 
 <a name="what-it-takes-to-run-a-model-locally"></a>
@@ -42,7 +44,9 @@ That payment would settle no author's claim. Congress should protect creators’
 
 Weights are the numerical values a model learns during training. Congress should give everyone the right to obtain the weights of a general-purpose model free of charge for personal, civic, and internal use, unless an independent regulator establishes that unrestricted release poses an exceptional danger. A clear license should let a user keep a copy, inspect it, run it privately, adapt it, and share it. Apply the same rule to a subscription model from OpenAI or Anthropic and to one from a public university. Selling access or a product built on a model would bring the commercial royalty into play.
 
-By *democratizing AI*, I mean more than cheaper access to corporate services. Individuals, universities, businesses, communities, and public institutions should have the practical freedom to develop, run, inspect, modify, maintain, and replace capable AI systems without seeking continuing permission from a dominant supplier. Publicly controlled computing, usable licenses, and independently deployable models can make that possible.
+Microsoft CEO Satya Nadella asks companies to consider what their employees reveal each time they correct a model. Knowing which answer is wrong, and why, is part of the expertise a business has spent years building.[^nadella-ip] Nadella gives a concrete example. Unilever adapted open-weight models to process trade claims. He reports that they performed comparably to a frontier model on Unilever’s own test, at a fraction of the cost, while Unilever kept control of its intellectual property.[^nadella-unilever]
+
+I want the same choice for a person who trains a model on what they know. If I teach a qualifying model to catch mistakes I recognize from thirty years of writing software, downloading my examples alone leaves me paying the supplier or doing the training again. The license should let me take a working copy of the version I trained and run it elsewhere. If the supplier stores my changes separately, I need both those files and the version of the base model they fit. I could keep using that copy for my own work, subject to the rights of clients and colleagues in any material I used.
 
 Open-weight models are indispensable to that independence. But releasing model weights alone does not democratize AI if people lack affordable computing, technical skills, and access to security and safety testing.
 
@@ -52,7 +56,7 @@ In December 2026, Chris Dagdigian ran Ergo on one M5 Ultra Mac Studio with 512 G
 
 MIT researchers found that inexpensive models gained ground on a test of knowledge and reasoning. Their follow-up shows how two systems can grow equally reliable on a one-hour task while the better-funded system still handles much longer assignments.[^meek-models] If the model on my desk can do the work I need, I have a real choice about paying someone else to do it.
 
-What matters to me is who makes that judgment. With my own copy, I can keep my documents on my equipment and keep working if a service closes. A school or library should have the same choice, including the option to pool computing costs with its neighbors.
+What matters to me is who makes that judgment. With my own copy, I can keep my documents on my equipment, use the version I have improved, and decide whether a hosted service is worth its price. A school or library should have the same choice, including the option to pool computing costs with its neighbors.
 
 <a name="independent-safety-review"></a>
 
@@ -62,11 +66,13 @@ Congress must account for what happens after release. Once distributed, model we
 
 Bill Gates asks Congress to require frontier developers to share safety evaluations with the government before release and to withhold models above a dangerous capability threshold in forms whose safeguards can be removed.[^gates] Brad Smith asks for mandatory government evaluations and authority to delay release at the frontier. He also warns that imposing the same requirements on ordinary open-weight projects could burden smaller developers that lack the resources to comply.[^smith] Senator Cantwell’s framework would give independent experts continuing access to test covered systems, require outside audits, and protect whistleblowers.[^cantwell]
 
-Congress should empower an independent regulator to test sufficiently capable open and closed systems against statutory thresholds, including tests without removable safeguards. If the evidence shows that unrestricted distribution would pose exceptional danger that available protections cannot contain, the regulator could delay release, allow controlled access, or prohibit distribution of the weights. It should publish its reasons and supporting evidence to the extent security permits. Developers and people denied access should be able to challenge the decision in court and obtain reconsideration when safeguards or capabilities change. The same process must apply to a public laboratory’s model and a private company’s. When harm occurs, investigators need access to test results, incident reports, and records of who authorized release. Courts must be able to order remedies against the company and any executive found legally responsible.
+Before a sufficiently capable open or closed system is released, an independent regulator should test it against statutory thresholds, including with its safeguards removed where possible. If the evidence shows that unrestricted distribution would pose exceptional danger that available protections cannot contain, the regulator could delay release, allow controlled access, or prohibit distribution of the weights. It should give written reasons and publish them with supporting evidence to the extent security permits. Developers and people denied access should be able to challenge the decision in court and obtain reconsideration when safeguards or capabilities change. The same process must apply to a public laboratory’s model and a private company’s.
+
+Congress should protect independent auditors and whistleblowers who report dangers. When harm occurs, investigators need access to test results, incident reports, and records of who authorized release. Courts must be able to order remedies against the company and any executive found legally responsible. A school that uses AI to deny a student a place must still answer for that decision. The same principle applies in hiring, patient care, and public benefits.
 
 **Who tests and who decides?** Smith suggests considering whether the riskiest frontier research should take place in government or national laboratories, drawing on the way nuclear research is governed.[^smith] One difference matters for release decisions. A laboratory can account for physical material in its custody. Once the public can copy a set of weights, recalling the original does little to contain the risk. Congress should fund secure facilities where qualified teams can evaluate a high-risk model before release. A laboratory that builds a model should submit it to outside evaluators. The regulator makes the release decision.
 
-The laboratories could also make public computing time and technical support available to universities, libraries, and smaller developers. Congress could put royalty proceeds into an audited commons fund to pay for that capacity, independent safety tests, and models that can be released for public use. A company using a public facility for proprietary research could pay a separate charge for the cost of that work. The Department of Energy already distinguishes proprietary work at its user facilities from research whose results users intend to publish.[^doe-facilities] The wider royalty would apply to commercial AI revenue whether or not a developer used a public laboratory.
+Congress should put royalty proceeds into an audited fund for libraries, open research, and public computing. National laboratories could use that money to hire independent teams to test frontier models in secure facilities and offer affordable computing time, training, and interoperable tools to universities, libraries, and small firms. Publicly funded general-purpose models that meet the safety standard should carry the same license to keep, run, adapt, and share them. A company using a public facility for proprietary research could pay a separate charge for the cost of that work. The Department of Energy already distinguishes proprietary work at its user facilities from research whose results users intend to publish.[^doe-facilities] The wider royalty would apply to commercial AI revenue whether or not a developer used a public laboratory.
 
 <a name="2-prevent-the-concentration-of-economic-and-political-power"></a>
 
@@ -88,11 +94,13 @@ Anthropic's November 2026 public offering is revealing. Alongside its IPO, seven
 
 The distinction between investment and control matters. Anthropic's filings also show that a separate founder-held Class F share gives its seven co-founders 50.1% of ordinary shareholder voting power. Its Long-Term Benefit Trust separately elects a majority of the board. In other words, enormous financial interests and highly concentrated governance rights coexist, but they operate through different structures.[^anthropic-governance]
 
-The Federal Trade Commission has documented how investments by major cloud providers in AI developers can create exclusivity arrangements, constrain competing relationships, and increase dependence on particular computing suppliers.[^ftc]
+The Federal Trade Commission has documented how investments by major cloud providers in AI developers can create exclusivity arrangements, constrain competing relationships, and increase dependence on particular computing suppliers.[^ftc] Congress should ensure that antitrust agencies can enforce competition law against arrangements that shut out alternative suppliers.
 
 Companies controlling essential AI infrastructure can influence who competes, what entry costs, and who captures the rewards. Businesses and workers may generate new value with AI while an increasing share of the returns flows to the owners of chips, computing capacity, and models. Without independent alternatives and effective competition, control of infrastructure can become control of economic opportunity.
 
-Congress should debate taxes on extraordinary gains to AI companies and their owners while it develops frontier safety legislation. Smith asks for action on safety in the first half of 2027.[^smith] Gates asks Congress to fund worker support before displacement becomes widespread and to reconsider tax incentives that favor automation.[^gates] In its severe-displacement scenario, Anthropic’s own economic policy framework considers higher capital-gains taxes and levies on AI use.[^anthropic-tax] I would use tax policy to help workers and communities through that transition. The public royalty would finance the institutions that keep the commons available and safe.
+Congress should fund worker support while people still have choices. Stanford researchers found that employment among 22- to 25-year-olds in occupations most exposed to AI lagged behind that of their less-exposed peers. Much of the gap arose through reduced hiring. The researchers found little evidence of economy-wide displacement and could not establish how much of the gap AI caused.[^employment] Gates urges Congress to fund retraining and support now and to reconsider tax incentives that favor automation.[^gates]
+
+Congress should pair the royalty on commercial AI sales with windfall taxes on extraordinary AI profits. The royalty would fund institutions everyone can use. The windfall taxes would help displaced workers retrain and support communities losing jobs. In its severe-displacement scenario, Anthropic considers higher capital-gains taxes and levies on AI use.[^anthropic-tax] Smith calls for safety legislation in the first half of 2027.[^smith] I ask Congress to take up the distribution of AI’s gains on that same timetable.
 
 ### 2.2 Dependence can destroy practical independence
 
@@ -104,7 +112,7 @@ Government faces the same danger. In 2025, Immigration and Customs Enforcement j
 
 A government may possess the legal power to regulate a corporation yet lack the practical ability to operate essential services without that corporation's cooperation. If enforcing the law risks disrupting those services, the supplier gains leverage even without making an explicit political demand.
 
-In 2024 U.S. agencies confirmed that Volt Typhoon, a Chinese state-sponsored group, had gained access to networks serving water, energy, communications, and other essential services. They assessed that the intruders were positioning themselves for possible disruption during a crisis.[^infrastructure] More capable AI could compound that existing risk. A water utility should know in advance who can operate its pumps and restore service if its digital supplier is unavailable. Public contracts should secure access to records, an independent means of operation, and regular recovery exercises. That gives an agency the practical freedom to enforce the law against a supplier.
+In 2024 U.S. agencies confirmed that Volt Typhoon, a Chinese state-sponsored group, had gained access to networks serving water, energy, communications, and other essential services. They assessed that the intruders were positioning themselves for possible disruption during a crisis.[^infrastructure] More capable AI could compound that existing risk. A water utility should know in advance who can operate its pumps and restore service if its digital supplier is unavailable. Public contracts should give the utility inspection rights and records it can take to another provider. They should also require regular tests showing that the utility can keep water flowing if the supplier leaves. That gives an agency the practical freedom to enforce the law against a supplier.
 
 ### 2.3 Economic power must not become political immunity
 
@@ -120,11 +128,19 @@ The same standard applies to companies that welcome oversight. Anthropic CEO Dar
 
 Accountability must reach both corporations and the individuals who direct them. Congress must ensure that investigators can obtain evidence, regulators can compel corrective action, and courts can enforce remedies even when doing so threatens enormous financial interests or powerful political relationships.
 
+I ask members of Congress to introduce or cosponsor legislation requiring a public royalty on commercial AI sales. That royalty would give everyone a share in the wealth built on our common inheritance. The right to keep and run a model, independent testing backed by law, and public institutions able to operate on their own terms would give people a say in how that technology is used.
+
 ---
 
 ## Sources and methodology
 
 ### Knowledge, rights, and safety
+
+[^human-record]: Denise Schmandt-Besserat traces accounting with clay tokens to about 8000 BCE and distinguishes it from later written scripts. [*The Evolution of Writing*, University of Texas at Austin](https://sites.utexas.edu/dsb/tokens/the-evolution-of-writing/).
+
+[^nadella-ip]: Satya Nadella, [*The Reverse Information Paradox*, July 12, 2026](https://snscratchpad.com/posts/reverse-information-paradox/).
+
+[^nadella-unilever]: Satya Nadella, [*The Two Frontiers of Intelligence*, December 6, 2026](https://snscratchpad.com/posts/two-frontiers-of-intelligence/). The comparison concerns Unilever’s trade-claims benchmark.
 
 [^openai-founding]: OpenAI, [*Introducing OpenAI*, December 11, 2015](https://openai.com/index/introducing-openai/).
 
@@ -155,6 +171,10 @@ Accountability must reach both corporations and the individuals who direct them.
 [^ai-safety]: [*International AI Safety Report 2026*](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026); [UK AI Security Institute, risks of increasingly capable open-weight models](https://www.aisi.gov.uk/blog/managing-risks-from-increasingly-capable-open-weight-ai-systems). These sources discuss irreversible release, removable safeguards, and risk mitigation.
 
 ### Capital concentration, infrastructure, and dependence
+
+[^oracle-workforce]: Oracle’s [fiscal 2025 annual report](https://www.sec.gov/Archives/edgar/data/1341439/000095017025087926/orcl-20250531.htm) and [fiscal 2026 annual report](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm) report about 162,000 and 141,000 full-time employees at their respective fiscal year ends. The revenue comparison covers Oracle’s entire business.
+
+[^employment]: Erik Brynjolfsson, Bharat Chandar, and Ruyu Chen, [August 12, 2026 update to *Canaries in the Coal Mine?*](https://digitaleconomy.stanford.edu/news/canariesaug26/). The authors discuss employment, hiring, and the limits of causal inference in payroll data through June 2026.
 
 [^infrastructure]: CISA, NSA, FBI, and partner agencies, [joint advisory on compromises of U.S. critical infrastructure, February 7, 2024](https://www.ic3.gov/CSA/2024/240207.pdf#page=2), executive summary.
 
