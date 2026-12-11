@@ -43,3 +43,5 @@ Removing the four sentences and their footnote reproduced the letter published i
 - [x] Check each new citation, the four pillars, existing section anchors, and both documents’ local links and footnotes. Include the paper in the publication script alongside the letter and plan.
 
 The letter renders the software example as a second paragraph. All 55 footnote calls in the letter and paper resolve to their 50 distinct definitions. Both documents retain their earlier section anchors and link to each other.
+
+- [x] Align the policy paper with Noble’s final letter. Royalties on commercial AI sales fund libraries, open research, and public computing. Windfall taxes on extraordinary AI profits support displaced workers and their communities. The paper also specifies independent testing before release, protections for auditors and whistleblowers, and contract terms that let public services keep operating when a supplier leaves.
