@@ -6,10 +6,10 @@ status: draft
 review_ready: true
 publication_ready: false
 recipients:
-  - Senator Maria Cantwell
-  - Senator Patty Murray
-  - Senator Elizabeth Warren
-  - Representative Kim Schrier
+- Senator Maria Cantwell
+- Senator Patty Murray
+- Senator Elizabeth Warren
+- Representative Kim Schrier
 ---
 
 # Democratizing Artificial Intelligence
@@ -23,9 +23,9 @@ Dear Senators Cantwell, Murray, and Warren, and Representative Schrier,
 
 Artificial intelligence should strengthen self-government and shared prosperity. I ask Congress to secure our share of the wealth AI creates and our right to decide for ourselves how to use it.
 
-When OpenAI announced its founding in 2015, it said artificial intelligence should be “as broadly and evenly distributed as possible.” Sam Altman told *Wired* that the AI the nonprofit hoped to build would be “freely owned by the world.” The following year, Elon Musk told Altman that one reason they had founded OpenAI was to keep a single company or a small group of people from controlling advanced AI.[^openai-founding][^altman-founding][^musk-founding] Eleven years later, a handful of AI companies still decide how much power to share. Congress must give this founding ambition the force of law.
+When OpenAI announced its founding in 2015, it said artificial intelligence should be “as broadly and evenly distributed as possible.” Sam Altman told *Wired* that the AI the nonprofit hoped to build would be “freely owned by the world.” The following year, Elon Musk told Altman that one reason they had founded OpenAI was to keep a single company or a small group of people from controlling advanced AI.[^openai-founding][^altman-founding][^musk-founding] Eleven years later, those same companies still decide how much power to share, and they have chosen to keep most of it. It is time to put their original promise into law.
 
-**Common Inheritance.** Require a public royalty on commercial AI revenue. Developers deserve a return on the cost and work of training a model, just as creators deserve consent and compensation and individuals deserve privacy. The human record is more than 5,500 years in the making.[^human-record] When developers turn that inheritance into products they sell, the public deserves a return on those sales.
+**Common Inheritance.** Require a public royalty on commercial AI revenue. Developers deserve a return on the cost and work of training a model, just as creators deserve consent and compensation and individuals deserve privacy. At the same time, every commercial model is built on centuries of shared human knowledge and public writing, and the public deserves a direct financial return from that inheritance.[^human-record]
 
 When a day’s work takes an hour, who gets the other seven? A nurse could spend more time with patients, or a worker could lose a paycheck while the model’s owner keeps collecting fees. In fiscal 2026, Oracle’s revenue rose $10 billion while its worldwide workforce shrank by about 21,000 full-time employees, a reduction the company attributed in part to its use of AI.[^oracle-workforce]
 
@@ -33,7 +33,7 @@ Bill Gates urges Congress to fund retraining and worker support now, while AI’
 
 **Open Weights.** Guarantee everyone the right to obtain qualifying model weights free of charge and to run, adapt, and share those models for personal, civic, and internal use. Microsoft CEO Satya Nadella wrote that a company should be able to use a model “without giving up the knowledge that makes it unique.”[^nadella-ip] Individual engineers, researchers, and small businesses deserve that same protection.
 
-If I train a model on what I’ve learned in thirty years of writing software, I should be able to keep and run the version I trained. Why should I have to rent my own know-how back? A Claude or ChatGPT subscription gives you no such right.[^model-access] Having a hundred models on the market means very little if a few companies control the weights behind all of them. I may still choose to pay for a hosted service for convenience, but I want the legal right to run my own software without depending on one.
+If I train a model on what I’ve learned in thirty years of writing software, I should be able to keep and run the version I trained rather than renting my own expertise back. A Claude or ChatGPT subscription gives you no such right.[^model-access] Having a hundred models on the market means very little if a few companies control the weights behind all of them. I may still choose to pay for a hosted service for convenience, but I want the legal right to run my own software without depending on one.
 
 **Binding Accountability.** Give independent regulators the power to test dangerous capabilities before release, investigate harm, and hold companies and responsible executives to account. Open weights come with an obvious risk: once a model has been copied, its developer cannot reliably recall every copy or ensure that safeguards stay in place. Bill Gates has urged Congress to require government review of frontier safety evaluations and to restrict releases above a dangerous capability threshold when safeguards can be removed.[^gates] Congress should authorize a regulator to limit release only when independent tests show exceptional danger that available safeguards cannot contain, backed by written reasons, public disclosure where security permits, a right of appeal in court, and reconsideration as the evidence changes.
 
@@ -47,7 +47,7 @@ Microsoft’s Brad Smith suggested national laboratories for the riskiest fronti
 
 1. **Establish a public right to qualifying model weights**, the numerical values a model learns during training. Require a license that lets people keep, inspect, adapt, and share a copy they can operate themselves.
 2. **Fund independent public computing.** Give communities affordable access to equipment, training, and interoperable tools. Require publicly funded general-purpose models that meet the safety standard to carry rights to independent use.
-3. **Collect a royalty on sales of model access, API calls, and paid AI products.** Use the royalty to fund public computing, libraries, and open research. Use windfall taxes on extraordinary AI profits to help workers and communities through displacement.
+3. **Collect a royalty on sales of model access, API calls, and paid AI products.** Use that revenue to fund public computing, libraries, and open research, and pair it with windfall taxes on extraordinary AI profits to help workers and communities through displacement.
 4. **Set enforceable safety thresholds for powerful open and closed models.** Require independent tests, including tests with safeguards removed. Protect auditors and whistleblowers, give investigators access to records, and give courts the power to order remedies.
 5. **Keep essential services under public control.** Enforce competition law against practices that shut out alternatives. Require public contracts to secure inspection rights, portable records, and a tested way to keep operating if a supplier leaves.
 
@@ -55,13 +55,13 @@ I am writing to my Washington delegation and to Senator Warren because her overs
 
 **Senator Cantwell:** Your October framework calls for enforceable standards, continuing independent tests, open-source protections, and wider access to computing.[^cantwell] Will you build on it by giving people the right to run qualifying models and requiring an independent, appealable decision before that right can be limited?
 
-**Senator Murray:** What appropriations would give national laboratories the staff to test frontier systems independently and give libraries and universities affordable computing time? What would you require in public contracts so agencies can keep operating when a supplier leaves?
+**Senator Murray:** What appropriations would give national laboratories the staff to test frontier systems independently and give libraries and universities affordable computing time, and how should public contracts ensure agencies can keep operating when a supplier leaves?
 
 **Representative Schrier:** Your work on the *Doctors Not AI Act* addresses accountability in consequential decisions affecting patients.[^schrier] How should Congress extend that same principle—keeping humans accountable for high-stakes decisions—to hiring, schools, and public benefits?
 
 **Senator Warren:** In calling for mandatory safety standards on December 9, you described a handful of Big Tech CEOs as “walking around like gods.”[^warren-governance] A chief executive’s word should face the same scrutiny as anyone else’s. At the Nvidia hearing, you asked how many chips the company sold to Megaspeed and which of them reached China. What powers should investigators have to obtain the records and check that testimony, and what remedies should courts be able to impose if the evidence establishes wrongdoing?
 
-I have written software since 1995 and worked inside Big Tech since 1998. Time and again, I have watched executives act as though technical success placed them above scrutiny. When the only people with the power to stop an abuse are the ones profiting from it, self-regulation is a dead end.
+I have written software since 1995 and worked inside Big Tech since 1998. Time and again, I have watched executives treat technical success as an excuse to ignore rules they force on everyone else. When the only people with the power to stop an abuse are the ones profiting from it, self-regulation is a dead end.
 
 Please identify the measures you support, the gaps you see, and the steps you intend to take. I would welcome a discussion with your staff and a chance to contribute my experience.
 
