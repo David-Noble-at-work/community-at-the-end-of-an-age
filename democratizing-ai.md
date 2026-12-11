@@ -1,6 +1,6 @@
 ---
 title: Democratizing Artificial Intelligence
-subtitle: Common Inheritance · Independent Capability · Binding Accountability · Distributed Control
+subtitle: Common Inheritance · Open Weights · Binding Accountability · Public Trust Governance
 type: congressional-letter
 status: draft
 review_ready: true
@@ -8,61 +8,62 @@ publication_ready: false
 recipients:
   - Senator Maria Cantwell
   - Senator Patty Murray
+  - Senator Elizabeth Warren
   - Representative Kim Schrier
 ---
 
 # Democratizing Artificial Intelligence
 
-Common Inheritance · Independent Capability · Binding Accountability · Distributed Control
+Common Inheritance · Open Weights · Binding Accountability · Public Trust Governance
 
-To: Senator Maria Cantwell, Senator Patty Murray, and Representative Kim Schrier\
+To: Senators Maria Cantwell, Patty Murray, and Elizabeth Warren, and Representative Kim Schrier\
 From: David Noble, Washington's 8th Congressional District
 
-Dear Senators Cantwell and Murray and Representative Schrier,
+Dear Senators Cantwell, Murray, and Warren, and Representative Schrier,
 
-AI is changing how we work. Stanford researchers found that employment among young workers lagged in jobs exposed to AI. Their data do not yet show widespread job losses across the economy.[^employment] Here in Big Tech, we already see companies cutting jobs.
+The question is no longer whether AI will change society. It is who will control that transformation, who will benefit, and who will bear its costs. I ask Congress to distribute control over artificial intelligence so that we, the people, share in the wealth it creates and have the power to use it to improve life for everyone, not just the technocrats and big business.
 
-AI's influence is spreading through education, medicine, science, government, and national security. The question is no longer whether AI will change society. It is who will control that transformation, who will benefit, and who will bear its costs.
+When OpenAI announced its founding in 2015, it said artificial intelligence should be “as broadly and evenly distributed as possible.” Sam Altman told *Wired* that the AI the nonprofit hoped to build would be “freely owned by the world.” The following year, Elon Musk told Altman that one reason they had founded OpenAI was to keep a single company or a small group of people from controlling advanced AI.[^openai-founding][^altman-founding][^musk-founding] Those statements expressed an ambition. A decade later, a handful of AI companies still decide how much power to share. Congress must give that founding ambition the force of law.
 
-We have seen what happens when powerful technology companies are allowed to police themselves. Social media brought people together and gave companies a financial stake in holding their attention. A four-year study of 4,285 young Americans found that those whose social media use grew more compulsive had more than twice the risk of suicidal behavior seen in peers who showed few signs of compulsive use.[^social-media-risk]
+**Common Inheritance.** Require a public royalty on commercial AI revenue. Developers deserve a return on the work of training a model. The public deserves a return on the human record it draws from, more than 5,500 years in the making.[^human-record] Creators retain their rights to consent and compensation, and individuals their right to privacy.
 
-In March 2026, a California jury found that Meta’s failure to warn about Instagram’s dangers to minors contributed to a young woman’s injuries.[^meta-ca] A New Mexico jury found that Meta misled consumers about children’s safety on its platforms.[^meta-nm]
+When a day’s work takes an hour, who gets the other seven? A nurse could spend more time with patients. A worker could lose a paycheck while the model’s owner keeps collecting fees. In fiscal 2026, Oracle’s revenue rose $10 billion while its worldwide workforce shrank by about 21,000 full-time employees. Oracle says its use of AI contributed to those reductions.[^oracle-workforce]
 
-We should not repeat the experiment in corporate self-regulation with AI. Congress must protect humanity's common inheritance of knowledge and establish enforceable public authority over corporations that control the infrastructure of AI.
+Bill Gates urges Congress to fund retraining and worker support now, while AI’s effect on employment is still limited.[^employment] He warns that “if you wait until the effect is much larger, it will be too late.”[^gates] I agree. When a company earns more with fewer workers, wages alone cannot spread those gains. A public royalty would return a share of every commercial AI sale to the people whose knowledge made it possible.
 
-The resources belong to the people, not the refiners. A company should be paid for the ingenuity and labor it brings to training a model. It should pay the public for the privilege of turning our common inheritance into a commercial product. But no one should gain an exclusive claim on the human record by packaging it as model weights. Anyone should be free to take a copy, run it on a machine they own, adapt it, and share it. I may still choose to pay for a service. I want the freedom to choose no service at all.
+**Open Weights.** Guarantee everyone the right to obtain qualifying model weights free of charge and to run, adapt, and share those models for personal, civic, and internal use. A Claude or ChatGPT subscription gives you no such right.[^model-access] A hundred models offer little independence if a handful of companies decide who gets the weights. I may still choose to pay for a service. I want the freedom to choose no service at all.
+
+**Binding Accountability.** Give independent regulators the power to test dangerous capabilities before release, investigate harm, and hold companies and responsible executives to account. Open weights raise a serious objection. Once a model has been copied, its developer cannot reliably recall every copy or ensure that safeguards stay in place. Bill Gates has urged Congress to require government review of frontier safety evaluations and to restrict releases above a dangerous capability threshold when safeguards can be removed.[^gates] Congress should authorize a regulator to limit release only when independent tests show exceptional danger that available safeguards cannot contain. Require reasons, public disclosure where security permits, a right of appeal in court, and reconsideration as the evidence changes.
+
+We know the price of leaving safety to the companies selling a product. A four-year study found that young Americans whose social media use grew more compulsive had more than twice the risk of suicidal behavior seen in peers with consistently low compulsive use.[^social-media-risk] In March 2026, a California jury found that Meta’s failure to warn about Instagram’s dangers to minors contributed to a young woman’s injuries. A New Mexico jury found that Meta misled consumers about children’s safety on its platforms.[^meta-ca][^meta-nm] Those verdicts came after the harm. Independent testing gives the public a chance to act earlier.
+
+**Public Trust Governance.** Give public institutions the people, computing capacity, and legal authority to operate independently of the suppliers they oversee. Buying a subscription may make sense for a library. But if the library builds a search tool for its local archives, its patrons should be able to keep using it on terms the library controls. A city faces a harder test. It must be able to investigate a technology supplier and still deliver clean water the next morning.
+
+Microsoft’s Brad Smith suggested national laboratories for the riskiest frontier research and has called for safety legislation in the first half of 2027.[^smith] Congress could use the proposed royalty to fund secure, independent testing and affordable computing for libraries, universities, and small firms. I ask you to take up the distribution of AI’s gains on the same timetable.
 
 ## What I am asking Congress to do
 
-I ask Congress to establish AI as a governed technological commons and to prevent its essential infrastructure from becoming a permanent source of private power beyond public control. Please identify the legislation, appropriations, and oversight measures your offices will support to achieve these five outcomes:
+1. **Establish a public right to qualifying model weights**, the numerical values a model learns during training. Require a license that lets people keep, inspect, adapt, and share a copy they can operate themselves.
+2. **Fund independent public computing.** Give communities affordable access to equipment, training, and interoperable tools. Require publicly funded general-purpose models that meet the safety standard to carry rights to independent use.
+3. **Collect a royalty on sales of model access, API calls, and paid AI products.** Dedicate it to stewardship of the commons. Separately, examine taxes on extraordinary corporate and personal gains from AI to help workers and communities through displacement.
+4. **Set enforceable safety thresholds for powerful open and closed models.** Require independent tests, including tests with safeguards removed. Protect auditors and whistleblowers, give investigators access to records, and give courts the power to order remedies.
+5. **Keep essential services under public control.** Enforce competition law against practices that shut out alternatives. Require public contracts to secure inspection rights, portable records, and a tested way to keep operating if a supplier leaves.
 
-1. **Guarantee a public right to general-purpose AI model weights.** Require developers to make the weights available free of charge, even for models offered only by subscription. Everyone should have an enforceable right to keep a copy, inspect and adapt it, run it privately, and share it. That right must survive the day a developer withdraws its service. Protect original inventions, creators’ rights, and personal privacy. Put any necessary safety limits under independent public review.
+I am writing to my Washington delegation and to Senator Warren because her oversight of technology suppliers bears directly on these requests.
 
-2. **Build publicly controlled and independently operated AI capacity.** Fund computing infrastructure that public institutions can actually own or govern, and require publicly funded general-purpose models and research to provide practical public-use and independent-deployment rights under appropriate safety conditions. Support open-weight alternatives, affordable computing, interoperability, and the technical resources communities and smaller organizations need.
+**Senator Cantwell:** Your October framework calls for enforceable standards, continuing independent tests, open-source protections, and wider access to computing.[^cantwell] Will you build on it by giving people the right to run qualifying models and requiring an independent, appealable decision before that right can be limited?
 
-3. **Protect creators and require a public royalty.** A developer that trains a model on our shared store of knowledge and sells a product or service built on it should pay a royalty to the public, including when it financed the training itself. Creators retain their own claims to consent and compensation. Require developers to account for the material they use and the royalties they owe.
-
-4. **Make safety and accountability independent and enforceable.** Apply proportionate, capability-based testing to powerful open and closed models alike. Protect independent auditors and investigators, require access to relevant evidence, establish effective remedies, and hold both corporations and responsible individuals accountable. Decisions restricting model releases must be subject to public standards and independent review—not a veto exercised by incumbent suppliers.
-
-5. **Impose structural limits on concentrated power.** Enforce competition law and scrutinize investments and exclusive supply arrangements that foreclose competition. Require public AI contracts to preserve independent inspection and portability. An agency must be able to keep serving the public if a supplier leaves, whether it changes providers or runs the model itself. Government must never lose the practical ability to regulate a company because it cannot operate without that company's permission.
-
-Senator Cantwell, your October 2026 framework already supports enforceable safety standards, independent audits, protections for open-source development, and wider access to computing.[^cantwell] The missing objective is the public's right to practical independence—not merely access to services that a few corporations continue to own and control.
-
-**Senator Cantwell:** Your framework addresses safety and access. Will you support legislation establishing the independent right to use and operate general-purpose AI, as well as enforceable limits on supplier dependence and concentrated ownership?
-
-**Senator Murray:** How will appropriations and procurement build AI infrastructure under genuinely public or independent control and equip oversight agencies to act against powerful suppliers?
+**Senator Murray:** What appropriations would give national laboratories the staff to test frontier systems independently and give libraries and universities affordable computing time? What would you require in public contracts so agencies can keep operating when a supplier leaves?
 
 **Representative Schrier:** Your work on the *Doctors Not AI Act* addresses accountability in consequential decisions affecting patients. What comparable enforceable protections and structural safeguards should Congress establish for employment, education, public services, and the wider AI economy?[^schrier]
 
-Humanity's accumulated knowledge should benefit humanity. AI must become a shared capability, not a permanent source of corporate privilege.
+**Senator Warren:** In calling for mandatory safety standards on December 9, you described a handful of Big Tech CEOs as “walking around like gods.”[^warren-governance] We are not impressed. A chief executive’s word should stand up to the same scrutiny as anyone else’s. At the Nvidia hearing, you asked how many chips the company sold to Megaspeed and which of them reached China. What powers should investigators have to obtain the records and check that testimony? What remedies should courts be able to impose if the evidence establishes wrongdoing?
 
-If the only people who can stop an abuse are the people accused of committing it, our system has failed the fundamental test of independent accountability.
+I have worked in software since 1995 and in Big Tech since 1998. I have personally witnessed the arrogance, intimidation, and cruelty that can accompany extraordinary technical success and executive power. I have seen leaders behave as though their accomplishments exempted them from the obligations they imposed on everyone else. If the only people who can stop an abuse are the people accused of committing it, our system has failed the fundamental test of independent accountability.
 
-This is the standard I ask Congress to establish.
+Please identify the measures you support, the gaps you see, and the steps you intend to take. I would welcome a discussion with your staff and a chance to contribute my experience.
 
-I have worked in software since 1995 and in Big Tech since 1998. I have personally witnessed the arrogance, intimidation, and cruelty that can accompany extraordinary technical success and executive power. I have seen leaders behave as though their accomplishments exempted them from the obligations they imposed on everyone else.
-
-Please identify the measures you support, the gaps you see, and the steps you intend to take. I would welcome a discussion with your staff and a chance to contribute my experience in software and technology.
+The human record is our common inheritance. I ask you to put these four principles into law so that all of us share in the wealth AI creates and in the power to decide how it is used.
 
 Sincerely,
 
@@ -77,6 +78,8 @@ David Noble\
 
 ### Work, social media, and accountability
 
+[^oracle-workforce]: Oracle’s [fiscal 2025 annual report](https://www.sec.gov/Archives/edgar/data/1341439/000095017025087926/orcl-20250531.htm) and [fiscal 2026 annual report](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm) report approximately 162,000 and 141,000 full-time employees, respectively, at May 31. The fiscal 2026 report records a $10.0 billion increase in revenue and says that using AI in Oracle’s operations contributed to workforce reductions. It does not quantify how many jobs were affected by AI.
+
 [^employment]: Erik Brynjolfsson, Bharat Chandar, and Ruyu Chen, [*Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence*, Stanford Digital Economy Lab, revised August 12, 2026](https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/). Payroll data through June 2026 show a sizable employment gap among workers aged 22–25 in AI-exposed occupations compared with the trend for less-exposed peers. The authors did not find widespread economy-wide job displacement or establish definitive causation.
 
 [^social-media-risk]: Yunyu Xiao and colleagues, [four-year U.S. cohort study, *JAMA*, June 18, 2025](https://doi.org/10.1001/jama.2025.7829). The adjusted risk ratio for suicidal behavior was 2.14 (95% confidence interval 1.61–2.85) for increasing versus consistently low addictive social media use. The observational study measured reported behavior, including suicide attempts.
@@ -86,6 +89,22 @@ David Noble\
 [^meta-nm]: [New Mexico Department of Justice, March 24, 2026, jury verdict on deceptive practices](https://nmdoj.gov/press-release/new-mexico-department-of-justice-wins-landmark-verdict-against-meta/). An [October 2021 email to Instagram head Adam Mosseri, entered in the U.S. Senate record](https://www.govinfo.gov/content/pkg/CHRG-118shrg60432/pdf/CHRG-118shrg60432-add1.pdf#page=5), shows what the company had measured years earlier. Of the 13- to 15-year-olds surveyed, 13% said they had received an unwanted sexual advance on Instagram in the previous seven days.
 
 ### Knowledge, rights, and safety
+
+[^human-record]: Archaeologist Denise Schmandt-Besserat documents the use of clay tokens to keep accounts in the Near East as early as 8000 BCE. [*The Evolution of Writing*, University of Texas at Austin](https://sites.utexas.edu/dsb/tokens/the-evolution-of-writing/).
+
+[^model-access]: [Anthropic’s consumer terms for Claude](https://www.anthropic.com/legal/consumer-terms) and [OpenAI’s terms for ChatGPT](https://openai.com/policies/terms-of-use/) cover access to their services. OpenAI separately offers [downloadable open-weight models](https://help.openai.com/en/articles/11870455-openai-open-weight-models-gpt-oss) for independent use.
+
+[^openai-founding]: OpenAI, [*Introducing OpenAI*, December 11, 2015](https://openai.com/index/introducing-openai/).
+
+[^altman-founding]: Steven Levy, [interview with Sam Altman, Elon Musk and Greg Brockman, *Wired*, December 11, 2015](https://www.wired.com/2015/12/how-elon-musk-and-y-combinator-plan-to-stop-computers-from-taking-over/). The quoted words are Altman’s.
+
+[^musk-founding]: Sam Altman, [interview with Elon Musk, Y Combinator, September 15, 2016](https://www.ycombinator.com/blog/elon-musk-on-how-to-build-the-future). Musk discusses concentration in the exchange beginning at 11:32.
+
+[^gates]: Bill Gates, [*An open letter to Congress*, December 4, 2026](https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress).
+
+[^smith]: Brad Smith, [*AI safety can’t wait*, Microsoft, December 8, 2026](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/), proposals 1 and 2.
+
+[^warren-governance]: Elizabeth Warren, [address at the Council on Foreign Relations, December 9, 2026](https://www.cfr.org/event/a-conversation-with-senator-elizabeth-warren). [TIME quotes the passage on tech CEOs](https://time.com/article/2026/12/09/elizabeth-warren-ai-big-tech-plans-senate-speech/). Her [December 3 questioning of Jensen Huang](https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang/) is a separate exchange.
 
 [^cantwell]: [Senate Commerce Committee, Senator Cantwell's six-part AI governance framework, October 7, 2026](https://www.commerce.senate.gov/press/dem/release/cantwell-outlines-comprehensive-governance-framework-for-safe-and-secure-frontier-ai/). A policy framework, not enacted law.
 
