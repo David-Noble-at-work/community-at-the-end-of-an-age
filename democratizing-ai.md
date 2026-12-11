@@ -16,24 +16,24 @@ recipients:
 
 Common Inheritance · Open Weights · Binding Accountability · Public Trust Governance
 
-To: Senators Maria Cantwell, Patty Murray, and Elizabeth Warren, and Representative Kim Schrier  
+To: Senators Maria Cantwell, Patty Murray, and Elizabeth Warren, and Representative Kim Schrier\
 From: David Noble, Washington's 8th Congressional District
 
 Dear Senators Cantwell, Murray, and Warren, and Representative Schrier,
 
-I am writing to ask Congress to ensure that artificial intelligence strengthens self-government and broadly shared prosperity rather than concentrating power in a handful of corporations. As AI becomes central to how we work and run public services, Congress—not a handful of executives—should decide who shares in the wealth it creates and who gets to use it.
+Artificial intelligence should strengthen self-government and shared prosperity. I ask Congress to secure our share of the wealth AI creates and our right to decide for ourselves how to use it.
 
-When OpenAI announced its founding in 2015, it said artificial intelligence should be “as broadly and evenly distributed as possible.” Sam Altman told *Wired* that the AI the nonprofit hoped to build would be “freely owned by the world.” The following year, Elon Musk told Altman that one reason they had founded OpenAI was to keep a single company or a small group of people from controlling advanced AI.[^openai-founding][^altman-founding][^musk-founding] Eleven years later, those same companies still decide how much power to share, and they have chosen to keep most of it. It is time to put their original promise into law.
+When OpenAI announced its founding in 2015, it said artificial intelligence should be “as broadly and evenly distributed as possible.” Sam Altman told *Wired* that the AI the nonprofit hoped to build would be “freely owned by the world.” The following year, Elon Musk told Altman that one reason they had founded OpenAI was to keep a single company or a small group of people from controlling advanced AI.[^openai-founding][^altman-founding][^musk-founding] Eleven years later, a handful of AI companies still decide how much power to share. Congress must give this founding ambition the force of law.
 
-**Common Inheritance.** Require a public royalty on commercial AI revenue. Developers deserve a return on the cost and work of training a model, just as creators deserve consent and compensation and individuals deserve privacy. At the same time, every commercial model is built on centuries of shared human knowledge and public writing, and the public deserves a direct financial return from that inheritance.[^human-record]
+**Common Inheritance.** Require a public royalty on commercial AI revenue. Developers deserve a return on the cost and work of training a model, just as creators deserve consent and compensation and individuals deserve privacy. The human record is more than 5,500 years in the making.[^human-record] When developers turn that inheritance into products they sell, the public deserves a return on those sales.
 
 When a day’s work takes an hour, who gets the other seven? A nurse could spend more time with patients, or a worker could lose a paycheck while the model’s owner keeps collecting fees. In fiscal 2026, Oracle’s revenue rose $10 billion while its worldwide workforce shrank by about 21,000 full-time employees, a reduction the company attributed in part to its use of AI.[^oracle-workforce]
 
-Bill Gates urges Congress to fund retraining and worker support now, while AI’s effect on employment is still limited, warning that “if you wait until the effect is much larger, it will be too late.”[^employment][^gates] When a company earns more with fewer workers, wages alone cannot spread those gains. A public royalty would return a share of every commercial AI sale to the people whose knowledge made it possible.
+Bill Gates urges Congress to fund retraining and worker support now, while AI’s effect on employment is still limited, warning that “if you wait until the effect is much larger, it will be too late.”[^employment][^gates] When a company earns more with fewer workers, wages alone cannot spread those gains. A public royalty would put a share of commercial AI sales into libraries, open research, and computing that people can use.
 
 **Open Weights.** Guarantee everyone the right to obtain qualifying model weights free of charge and to run, adapt, and share those models for personal, civic, and internal use. Microsoft CEO Satya Nadella wrote that a company should be able to use a model “without giving up the knowledge that makes it unique.”[^nadella-ip] Individual engineers, researchers, and small businesses deserve that same protection.
 
-If I train a model on what I’ve learned in thirty years of writing software, I should be able to keep and run the version I trained rather than renting my own expertise back. A Claude or ChatGPT subscription gives you no such right.[^model-access] Having a hundred models on the market means very little if a few companies control the weights behind all of them. I may still choose to pay for a hosted service for convenience, but I want the legal right to run my own software without depending on one.
+If I train a model on what I’ve learned in thirty years of writing software, I should be able to keep and run the version I trained. Why should I have to rent my own know-how back? A Claude or ChatGPT subscription gives you no such right.[^model-access] Having a hundred models on the market means very little if a few companies control the weights behind all of them. I may still choose to pay for a hosted service for convenience, but I want the legal right to run my own software without depending on one.
 
 **Binding Accountability.** Give independent regulators the power to test dangerous capabilities before release, investigate harm, and hold companies and responsible executives to account. Open weights come with an obvious risk: once a model has been copied, its developer cannot reliably recall every copy or ensure that safeguards stay in place. Bill Gates has urged Congress to require government review of frontier safety evaluations and to restrict releases above a dangerous capability threshold when safeguards can be removed.[^gates] Congress should authorize a regulator to limit release only when independent tests show exceptional danger that available safeguards cannot contain, backed by written reasons, public disclosure where security permits, a right of appeal in court, and reconsideration as the evidence changes.
 
@@ -47,7 +47,7 @@ Microsoft’s Brad Smith suggested national laboratories for the riskiest fronti
 
 1. **Establish a public right to qualifying model weights**, the numerical values a model learns during training. Require a license that lets people keep, inspect, adapt, and share a copy they can operate themselves.
 2. **Fund independent public computing.** Give communities affordable access to equipment, training, and interoperable tools. Require publicly funded general-purpose models that meet the safety standard to carry rights to independent use.
-3. **Collect a royalty on sales of model access, API calls, and paid AI products.** Use that revenue to fund public computing, libraries, and open research, and pair it with windfall taxes on extraordinary AI profits to help workers and communities through displacement.
+3. **Collect a royalty on sales of model access, API calls, and paid AI products.** Use the royalty to fund public computing, libraries, and open research. Use windfall taxes on extraordinary AI profits to help workers and communities through displacement.
 4. **Set enforceable safety thresholds for powerful open and closed models.** Require independent tests, including tests with safeguards removed. Protect auditors and whistleblowers, give investigators access to records, and give courts the power to order remedies.
 5. **Keep essential services under public control.** Enforce competition law against practices that shut out alternatives. Require public contracts to secure inspection rights, portable records, and a tested way to keep operating if a supplier leaves.
 
@@ -61,7 +61,7 @@ I am writing to my Washington delegation and to Senator Warren because her overs
 
 **Senator Warren:** In calling for mandatory safety standards on December 9, you described a handful of Big Tech CEOs as “walking around like gods.”[^warren-governance] A chief executive’s word should face the same scrutiny as anyone else’s. At the Nvidia hearing, you asked how many chips the company sold to Megaspeed and which of them reached China. What powers should investigators have to obtain the records and check that testimony, and what remedies should courts be able to impose if the evidence establishes wrongdoing?
 
-I have written software since 1995 and worked inside Big Tech since 1998. Silicon Valley has spent decades turning ordinary commercial luck, timing, and family connections into origin myths of solitary genius—and treating that mythology as a license to ignore rules imposed on everyone else. Time and again, I have watched executives act as though technical success placed them above scrutiny. When the only people with the power to stop an abuse are the ones profiting from it, self-regulation is a dead end.
+I have written software since 1995 and worked inside Big Tech since 1998. Time and again, I have watched executives act as though technical success placed them above scrutiny. When the only people with the power to stop an abuse are the ones profiting from it, self-regulation is a dead end.
 
 Please identify the measures you support, the gaps you see, and the steps you intend to take. I would welcome a discussion with your staff and a chance to contribute my experience.
 
@@ -69,7 +69,7 @@ Please put these four principles into law so that the public shares in the wealt
 
 Sincerely,
 
-David Noble  
+David Noble\
 <David@thenobles.us>
 
 *[Supporting policy proposal and evidence](democratizing-ai-policy.md)*
