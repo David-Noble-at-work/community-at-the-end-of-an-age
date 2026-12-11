@@ -24,6 +24,6 @@ Readers of the [repository introduction](../../../README.md) should see both aim
 
 ## Implementation and verification
 
-- [ ] Compare the saved introduction with the version on the merged branch immediately before editing. Apply the three changes above.
-- [ ] Verify the three passages against the letter and paper. Check that all four pillar headings, the remaining README text, the links, and both supporting documents are intact.
-- [ ] Render the tracked Markdown and run the repository’s link and whitespace checks. Include the README and this plan in the follow-up pull request for Noble to review and merge.
+- [x] Compare the saved introduction with the version on the merged branch immediately before editing. Apply the three changes above.
+- [x] Verify the three passages against the letter and paper. Check that all four pillar headings, the remaining README text, the links, and both supporting documents are intact.
+- [x] Render the nine tracked Markdown files, check local links and whitespace, and prepare the README and this plan for the follow-up pull request.
